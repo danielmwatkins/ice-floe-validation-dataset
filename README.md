@@ -67,6 +67,7 @@ The data directory has subdirectories
    * `binary_landfast/`
    * `labeled_floes/`
    * `property_tables/`
+   * `labeled_psd/`
 
 The files all follow a strict, informative naming convention. Each scene is defined by a unique identifier with the format `NNN-region_name-100km-YYYYMMDD` where NNN is the zero-padded, three digit case number. 
 1. MODIS images: `NNN-region_name-100km-YYYYMMDD.satellite_name.image_type.250m.tiff`. Each case specifies a date and location, and contains two satellite images (Aqua and Terra). MODIS image types are `cloudfraction` (RGB), `truecolor` (Bands 1-4-3), `falsecolor` (Bands 7-2-1), and `landmask`.
