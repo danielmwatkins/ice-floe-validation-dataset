@@ -1,379 +1,379 @@
-case_number,region,start_date,satellite,pass_time,center_lon,center_lat,center_x,center_y,image_size_km,month,sea_ice_fraction,mean_sea_ice_concentration,visible_sea_ice,visible_landfast_ice,visible_floes,visible_water,number_floes,minimum_floe_size,maximum_floe_size,cloud_fraction_manual,cloud_category_manual,water_sample,cloud_sample,ice_sample,artifacts,quantitative_assessment_analyst,quantitative_assessment_reviewer,floe_labels_analyst,floe_labels_reviewer,sample_analyst,sample_reviewer,psd_file,floe_obscuration,landfast_obscuration,modis_cloud_error,notes
-1,baffin_bay,2022-09-11,terra,2022-09-11 19:08:30,-91.5275,77.8010,-962500,-912500,100,9,1,0.573,yes,no,yes,yes,11,629.6,6926,0.5,thin,yes,yes,,yes,daniel,emma,daniel,ashfaq,daniel,,yes,heavy,,no,reclassified landfast ice (likely cloud deck)
-1,baffin_bay,2022-09-11,aqua,2022-09-11 17:34:20,-91.5275,77.8010,-962500,-912500,100,9,1,0.573,yes,no,yes,yes,11,610.2,6712,0.4,thin,yes,yes,,yes,ethan,daniel,daniel,ashfaq,daniel,,yes,heavy,,no,reclassified landfast ice (likely cloud deck); aa: one floe at the bottom right
-2,baffin_bay,2015-03-12,aqua,2015-03-12 16:52:37,-81.9643,76.0579,-912500,-1212500,100,3,1,0.858,yes,yes,yes,yes,4,278.5,1114,0.2,scattered,no,no,,no,ethan,daniel,,ashfaq,,,,,,no,
-2,baffin_bay,2015-03-12,terra,2015-03-12 18:09:23,-81.9643,76.0579,-912500,-1212500,100,3,1,0.858,yes,yes,yes,yes,1,182,182,0.2,thin,no,no,,no,daniel,emma,,ashfaq,,,,,,no,
-3,baffin_bay,2012-04-19,aqua,2012-04-19 16:09:29,-79.5793,75.6372,-887500,-1287500,100,4,1,0.873,yes,yes,no,yes,0,0,0,0.8,thin,yes,,,no,ethan,daniel,,ashfaq,daniel,,,,heavy,no,
-3,baffin_bay,2012-04-19,terra,2012-04-19 17:26:07,-79.5793,75.6372,-887500,-1287500,100,4,1,0.873,yes,yes,no,yes,0,0,0,0.8,thin,no,,,yes,daniel,emma,,ashfaq,,,,,heavy,no,
-4,baffin_bay,2019-09-25,aqua,2019-09-25 15:51:00,-76.8094,79.3029,-612500,-987500,100,9,1,0.822,yes,yes,yes,yes,2,86,172,0.6,scattered,yes,,,yes,ethan,daniel,emma,daniel,daniel,,yes,light,,no,
-4,baffin_bay,2019-09-25,terra,2019-09-25 18:44:48,-76.8094,79.3029,-612500,-987500,100,9,1,0.822,yes,yes,yes,yes,1,66,66,0.8,scattered,yes,,,yes,daniel,emma,emma,daniel,daniel,,yes,moderate,,no,"aa: floe at (220, 300) (dmw: maybe, difficult to discern)"
-5,baffin_bay,2013-03-08,terra,2013-03-08 17:56:22,-74.8142,78.2037,-637500,-1112500,100,3,1,0.845,yes,yes,yes,yes,24,159.7,3832,0.1,scattered,yes,,,no,daniel,emma,daniel,ashfaq,daniel,,yes,light,,no,"aa: (150, 320)"
-5,baffin_bay,2013-03-08,aqua,2013-03-08 15:02:16,-74.8142,78.2037,-637500,-1112500,100,3,1,0.845,yes,yes,yes,yes,17,153.8,2615,0.3,scattered,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,light,,no,
-6,baffin_bay,2022-05-30,terra,2022-05-30 16:44:44,-73.3612,75.2608,-762500,-1412500,100,5,1,0.785,yes,no,yes,yes,186,282.3,52502,0.1,thin,yes,,,yes,daniel,emma,emma,daniel,daniel,,yes,moderate,,no,dw: cleaned edges and added more floes; aa: most beautiful images might require hardest of the works
-6,baffin_bay,2022-05-30,aqua,2022-05-30 15:28:46,-73.3612,75.2608,-762500,-1412500,100,5,1,0.785,yes,no,yes,yes,177,286.4,50693,0.1,opaque,no,,,yes,ethan,daniel,emma,daniel,,,yes,moderate,,no,dw: cleaned edges and added more floes
-7,baffin_bay,2007-08-25,aqua,2007-08-25 15:38:18,-72.8973,78.9352,-562500,-1062500,100,8,0.944,0.419,yes,no,yes,yes,60,132.1,7924,0.9,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,aa: very impressive!
-7,baffin_bay,2007-08-25,terra,2007-08-25 18:32:59,-72.8973,78.9352,-562500,-1062500,100,8,0.944,0.419,yes,no,yes,yes,58,131.6,7632,0.7,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,mk: clouds are more sparse compared to another one
-8,baffin_bay,2011-05-06,aqua,2011-05-06 15:01:54,-72.2842,77.7110,-612500,-1187500,100,5,1,0.885,yes,yes,yes,yes,20,224.6,4492,0.7,scattered,no,,,no,ethan,daniel,ellen,ashfaq,,,yes,moderate,,no,daniel: added a few additional floes
-8,baffin_bay,2011-05-06,terra,2011-05-06 17:56:04,-72.2842,77.7110,-612500,-1187500,100,5,1,0.885,yes,yes,yes,yes,5,118,590,0.7,opaque,no,,,no,daniel,emma,ellen,ashfaq,,,yes,light,,no,ellen: no floes identified. double check this is intentional! daniel: added a few floes based on my best estimates
-9,baffin_bay,2012-04-22,aqua,2012-04-22 15:02:14,-72.2553,77.2009,-637500,-1237500,100,4,1,0.687,yes,yes,yes,yes,12,930.2,11162,0.7,scattered,yes,,,yes,ethan,daniel,emma,daniel,daniel,,yes,moderate,,no,"aa: (300, 270) (dmw: can't see all sides, so I can't draw a good outline)"
-9,baffin_bay,2012-04-22,terra,2012-04-22 17:56:10,-72.2553,77.2009,-637500,-1237500,100,4,1,0.687,yes,yes,yes,yes,10,1121.1,11211,0.4,thin,no,,,no,daniel,emma,emma,daniel,,,yes,moderate,,no,
-10,baffin_bay,2021-06-02,aqua,2021-06-02 16:38:59,-72.1811,75.6736,-712500,-1387500,100,6,1,0.758,yes,no,yes,yes,21,866.9,18204,0.9,thin,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,heavy,,no,
-10,baffin_bay,2021-06-02,terra,2021-06-02 17:54:17,-72.1811,75.6736,-712500,-1387500,100,6,1,0.758,yes,no,yes,yes,29,710.3,20600,1,thin,no,,,yes,daniel,emma,daniel,ashfaq,,,yes,heavy,,no,"aa: (250, 280)"
-11,baffin_bay,2011-07-02,aqua,2011-07-02 16:31:43,-70.7347,72.3303,-837500,-1737500,100,7,0.8,0.388,yes,no,yes,yes,105,105.8,11112,0,none,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,yes,aa: more areas need to be covered by water sample
-11,baffin_bay,2011-07-02,terra,2011-07-02 17:50:48,-70.7347,72.3303,-837500,-1737500,100,7,0.8,0.388,yes,no,yes,yes,75,135.4,10157,0.1,thin,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,none,,yes,
-12,baffin_bay,2009-04-26,aqua,2009-04-26 10:38:00,-69.5505,79.7507,-462500,-1012500,100,4,1,0.856,yes,yes,yes,yes,14,1233.7,17272,0.2,scattered,yes,,,yes,ethan,daniel,ellen,ashfaq,daniel,,yes,none,,yes,"aa: (100, 160)"
-12,baffin_bay,2009-04-26,terra,2009-04-26 18:21:11,-69.5505,79.7507,-462500,-1012500,100,4,1,0.856,yes,yes,yes,yes,19,880,16720,0.1,scattered,yes,,,no,daniel,emma,ellen,ashfaq,daniel,,yes,none,,yes,"daniel: added landfast ice labels, aa: (40, 160)"
-13,baffin_bay,2012-05-27,terra,2012-05-27 16:49:10,-69.0920,74.5432,-687500,-1537500,100,5,1,0.707,yes,no,yes,yes,63,297.9,18770,0.8,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,"aa: (180, 0)"
-13,baffin_bay,2012-05-27,aqua,2012-05-27 15:31:46,-69.0920,74.5432,-687500,-1537500,100,5,1,0.707,yes,no,yes,yes,45,386.5,17392,0.6,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,"aa: (220, 0)"
-14,baffin_bay,2022-07-06,terra,2022-07-06 17:02:27,-69.0755,72.3157,-787500,-1762500,100,7,1,0.681,yes,no,yes,yes,85,275.6,23426,0.1,none,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,mk: a tiny fraction of clouds exist; aa: big individual floe at the center? (dmw: center floe boundaries are ambiguous)
-14,baffin_bay,2022-07-06,aqua,2022-07-06 15:39:23,-69.0755,72.3157,-787500,-1762500,100,7,1,0.681,yes,no,yes,yes,90,257.2,23148,0.1,none,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,mk: a tiny fraction of clouds exist; aa: more areas need to be covered by water sample
-15,baffin_bay,2021-08-04,terra,2021-08-04 18:47:17,-68.1986,80.3552,-412500,-962500,100,8,1,0.662,yes,yes,yes,yes,4,119.5,478,0.4,scattered,yes,,,no,daniel,emma,ethan,daniel,daniel,,yes,heavy,,no,
-15,baffin_bay,2021-08-04,aqua,2021-08-04 14:19:04,-68.1986,80.3552,-412500,-962500,100,8,1,0.662,yes,yes,yes,yes,3,147,441,0.7,thin,yes,,,no,ethan,daniel,ethan,daniel,daniel,,yes,light,,no,
-16,baffin_bay,2007-06-05,terra,2007-06-05 16:12:22,-64.7989,74.7568,-562500,-1562500,100,6,1,0.635,yes,no,yes,yes,133,232.8,30965,0.9,thin,yes,,,yes,daniel,emma,daniel,ashfaq,daniel,,yes,moderate,,no,aa: some missing floes from its Aqua counterpart. Intentional?
-16,baffin_bay,2007-06-05,aqua,2007-06-05 16:32:38,-64.7989,74.7568,-562500,-1562500,100,6,1,0.635,yes,no,yes,yes,140,231.6,32424,0.9,thin,no,,,yes,ethan,daniel,daniel,ashfaq,,,yes,moderate,,no,
-17,baffin_bay,2008-08-16,aqua,2008-08-16 11:04:29,-64.3978,81.3301,-312500,-887500,100,8,1,0.824,yes,no,yes,yes,15,94.5,1417,0.9,scattered,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,"mk: I can't see the artifacts here dw: bottom left; aa: (320, 170)"
-17,baffin_bay,2008-08-16,terra,2008-08-16 17:12:35,-64.3978,81.3301,-312500,-887500,100,8,1,0.824,yes,no,yes,yes,29,123.6,3584,0.9,scattered,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,light,,yes,
-18,baffin_bay,2012-09-15,aqua,2012-09-15 13:11:21,-63.9046,81.1133,-312500,-912500,100,9,1,0.860,yes,yes,yes,yes,26,124.1,3227,0.1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,yes,
-18,baffin_bay,2012-09-15,terra,2012-09-15 17:42:45,-63.9046,81.1133,-312500,-912500,100,9,1,0.860,yes,yes,yes,yes,19,159.6,3033,0.5,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,no,
-19,baffin_bay,2008-07-04,terra,2008-07-04 15:55:31,-63.6456,70.3369,-687500,-2037500,100,7,1,0.660,yes,no,yes,yes,62,369.1,22885,1,thin,yes,,,no,daniel,emma,daniel,ashfaq,daniel,,yes,moderate,,no,
-19,baffin_bay,2008-07-04,aqua,2008-07-04 16:13:44,-63.6456,70.3369,-687500,-2037500,100,7,1,0.660,yes,no,yes,yes,73,301.7,22024,1,thin,no,,,no,ethan,daniel,daniel,ashfaq,,,yes,moderate,,no,
-20,baffin_bay,2007-06-03,aqua,2007-06-03 15:06:09,-57.4881,72.5214,-412500,-1862500,100,6,0.6,0.390,yes,no,no,yes,0,0,0,0.3,thin,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,"mk: not sure they are floes. dw: changed floes visible to ""no"". Clearly ice, but sub-pixel sizes."
-20,baffin_bay,2007-06-03,terra,2007-06-03 16:24:52,-57.4881,72.5214,-412500,-1862500,100,6,0.6,0.390,yes,no,no,yes,0,0,0,0.3,thin,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,"mk: not sure they are floes dw: changed floes visible to ""no"". Clearly ice, but sub-pixel sizes."
-21,baffin_bay,2014-03-29,terra,2014-03-29 16:07:22,-55.9228,70.0985,-412500,-2137500,100,3,1,0.912,yes,no,yes,yes,35,460.9,16132,0.8,thin,yes,,,no,daniel,emma,emma,daniel,daniel,,yes,light,,no,
-21,baffin_bay,2014-03-29,aqua,2014-03-29 16:25:53,-55.9228,70.0985,-412500,-2137500,100,3,1,0.912,yes,no,yes,yes,24,547,13127,0.8,opaque,no,,,no,ethan,daniel,emma,daniel,,,yes,light,,no,
-22,barents_kara_seas,2006-09-09,aqua,2006-09-09 7:13:26,18.0834,81.6028,812500,-412500,100,9,0.88,0.715,yes,no,yes,yes,76,155.3,11801,0.8,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,no,"mk: artifiacts exist in the terra; aa (200, 200)"
-22,barents_kara_seas,2006-09-09,terra,2006-09-09 11:44:13,18.0834,81.6028,812500,-412500,100,9,0.88,0.715,yes,no,yes,yes,70,181.8,12727,1,scattered,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,moderate,,yes,"mk: artifiacts exist in the terra; aa: (240, 380)"
-23,barents_kara_seas,2019-03-04,aqua,2019-03-04 9:45:00,26.8698,76.3421,1412500,-462500,100,3,0.88,0.574,yes,no,yes,yes,9,533.1,4798,1,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,"aa: (350, 380)"
-23,barents_kara_seas,2019-03-04,terra,2019-03-04 11:03:00,26.8698,76.3421,1412500,-462500,100,3,0.88,0.574,yes,no,yes,yes,1,625,625,1,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-24,barents_kara_seas,2015-04-26,aqua,2015-04-26 8:09:00,31.1225,79.9219,1062500,-262500,100,4,1,0.913,yes,no,no,yes,0,0,0,0.9,opaque,no,,,no,daniel,ethan,,ashfaq,,,,,,no,
-24,barents_kara_seas,2015-04-26,terra,2015-04-26 12:40:00,31.1225,79.9219,1062500,-262500,100,4,1,0.913,yes,no,no,yes,0,0,0,0.9,opaque,no,,,yes,daniel,ethan,,ashfaq,,,,,,no,
-25,barents_kara_seas,2009-03-02,aqua,2009-03-02 8:48:50,33.4952,76.7504,1412500,-287500,100,3,0.84,0.644,yes,no,yes,yes,74,227.5,16837,0.1,scattered,yes,,,no,daniel,ethan,daniel,ashfaq,daniel,,yes,light,,yes,
-25,barents_kara_seas,2009-03-02,terra,2009-03-02 11:39:48,33.4952,76.7504,1412500,-287500,100,3,0.84,0.644,yes,no,yes,yes,67,242,16216,0.2,scattered,yes,,,yes,daniel,ethan,daniel,ashfaq,daniel,,yes,light,,yes,
-26,barents_kara_seas,2014-06-21,aqua,2014-06-21 7:49:32,37.6656,78.2887,1262500,-162500,100,6,0.64,0.336,yes,no,no,yes,0,0,0,0.9,thin,yes,,,no,daniel,ethan,,ashfaq,daniel,,,,,yes,
-26,barents_kara_seas,2014-06-21,terra,2014-06-21 10:43:59,37.6656,78.2887,1262500,-162500,100,6,0.64,0.336,yes,no,no,yes,0,0,0,0.9,thin,no,,,no,daniel,ethan,,ashfaq,,,,,,no,
-27,barents_kara_seas,2013-04-22,aqua,2013-04-22 7:55:46,41.5761,76.5349,1462500,-87500,100,4,0.52,0.551,yes,no,no,yes,0,0,0,0.7,thin,yes,,,no,daniel,ethan,,ashfaq,daniel,,,,,yes,
-27,barents_kara_seas,2013-04-22,terra,2013-04-22 10:50:04,41.5761,76.5349,1462500,-87500,100,4,0.52,0.551,yes,no,no,yes,0,0,0,1,thin,no,,,no,daniel,ethan,,ashfaq,,,,,,no,
-28,barents_kara_seas,2018-08-19,aqua,2018-08-19 4:34:17,44.0608,82.9687,762500,-12500,100,8,0.52,0.734,no,no,no,no,0,0,0,1,opaque,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-28,barents_kara_seas,2018-08-19,terra,2018-08-19 10:43:43,44.0608,82.9687,762500,-12500,100,8,0.52,0.734,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,yes,
-29,barents_kara_seas,2014-07-08,terra,2014-07-08 9:47:47,49.7079,80.1817,1062500,87500,100,7,0.706,0.588,yes,yes,yes,yes,12,131.8,1581,0.4,scattered,yes,,,no,daniel,ethan,emma,daniel,daniel,,yes,moderate,,no,dmw: added a few more floes
-29,barents_kara_seas,2014-07-08,aqua,2014-07-08 6:54:17,49.7079,80.1817,1062500,87500,100,7,0.706,0.588,yes,yes,yes,yes,7,80.9,566,0.2,scattered,yes,,,yes,daniel,ethan,emma,daniel,daniel,,yes,light,,no,dmw: added a few more floes
-30,barents_kara_seas,2011-05-10,terra,2011-05-10 9:17:08,53.8646,77.3202,1362500,212500,100,5,0.76,0.492,yes,no,no,yes,0,0,0,0.8,opaque,no,,,no,daniel,ethan,,ashfaq,,,,,,no,
-30,barents_kara_seas,2011-05-10,aqua,2011-05-10 8:00:43,53.8646,77.3202,1362500,212500,100,5,0.76,0.492,yes,no,no,yes,0,0,0,0.9,opaque,no,,,yes,daniel,ethan,,ashfaq,,,,,,no,
-31,barents_kara_seas,2015-04-28,aqua,2015-04-28 7:53:50,54.4092,69.7365,2187500,362500,100,4,0.64,0.538,yes,no,no,yes,0,0,0,0.9,thin,no,,,no,daniel,ethan,,ashfaq,,,,,,no,
-31,barents_kara_seas,2015-04-28,terra,2015-04-28 9:13:07,54.4092,69.7365,2187500,362500,100,4,0.64,0.538,yes,no,no,yes,0,0,0,0.9,thin,no,,,yes,daniel,ethan,,ashfaq,,,,,,no,"aa: (30, 240)"
-32,barents_kara_seas,2014-05-01,terra,2014-05-01 8:35:00,60.8759,76.9777,1362500,387500,100,5,1,0.619,yes,no,yes,yes,27,126.7,3422,0.1,thin,yes,,,no,daniel,ethan,daniel,ashfaq,daniel,,yes,light,,yes,aa: more floes can be added on top right
-32,barents_kara_seas,2014-05-01,aqua,2014-05-01 7:18:00,60.8759,76.9777,1362500,387500,100,5,1,0.619,yes,no,yes,yes,24,124.5,2988,0.1,thin,yes,,,no,daniel,ethan,daniel,ashfaq,daniel,,yes,none,,yes,"aa: (250, 40)"
-33,barents_kara_seas,2011-06-01,terra,2011-06-01 8:40:58,62.2415,72.6104,1812500,562500,100,6,0.96,0.540,yes,no,yes,yes,64,124.5,7969,1,thin,yes,,,no,daniel,ethan,ellen,ashfaq,daniel,,yes,light,,no,"aa: (180, 220)"
-33,barents_kara_seas,2011-06-01,aqua,2011-06-01 7:22:14,62.2415,72.6104,1812500,562500,100,6,0.96,0.540,yes,no,yes,yes,9,317.3,2856,0.7,thin,no,,,no,daniel,ethan,ellen,daniel,,,yes,moderate,,no,thin and opaque clouds present
-34,barents_kara_seas,2020-07-10,terra,2020-07-10 9:34:17,62.3005,82.6373,762500,237500,100,7,1,0.754,yes,no,yes,yes,93,137,12737,1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,mk: a less fraction of clouds exist
-34,barents_kara_seas,2020-07-10,aqua,2020-07-10 3:25:31,62.3005,82.6373,762500,237500,100,7,1,0.754,no,no,no,no,0,0,0,0.6,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,none,,no,
-35,barents_kara_seas,2011-08-05,aqua,2011-08-05 6:28:29,63.0198,79.9533,1037500,337500,100,8,0.958,0.659,yes,no,no,yes,0,0,0,0.9,opaque,yes,,,yes,daniel,ethan,,ashfaq,daniel,,,,,no,
-35,barents_kara_seas,2011-08-05,terra,2011-08-05 9:22:18,63.0198,79.9533,1037500,337500,100,8,0.958,0.659,yes,no,no,yes,0,0,0,0.9,opaque,yes,,,yes,daniel,ethan,,ashfaq,daniel,,,,,no,
-36,barents_kara_seas,2020-07-01,aqua,2020-07-01 5:09:17,63.8384,79.6636,1062500,362500,100,7,0.96,0.848,yes,no,no,no,0,0,0,1,opaque,no,,,yes,daniel,ethan,emma,daniel,,,yes,light,,no,dw: potential floe is too ambiguous
-36,barents_kara_seas,2020-07-01,terra,2020-07-01 9:40:53,63.8384,79.6636,1062500,362500,100,7,0.96,0.848,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,ethan,emma,daniel,,,yes,heavy,,no,dw: potential floe is too ambiguous
-37,barents_kara_seas,2007-03-26,terra,2007-03-26 9:28:41,66.6660,80.9542,912500,362500,100,3,1,0.824,yes,yes,yes,yes,35,256.7,8985,1,scattered,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,light,,yes,
-37,barents_kara_seas,2007-03-26,aqua,2007-03-26 4:57:24,66.6660,80.9542,912500,362500,100,3,1,0.824,yes,yes,yes,yes,18,228.7,4116,0.8,scattered,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,dw: landfast ice checked on Worldview
-38,barents_kara_seas,2014-08-02,aqua,2014-08-02 5:08:25,88.3397,78.7700,887500,837500,100,8,1,0.752,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-38,barents_kara_seas,2014-08-02,terra,2014-08-02 8:02:24,88.3397,78.7700,887500,837500,100,8,1,0.752,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-39,barents_kara_seas,2017-05-26,terra,2017-05-26 9:16:47,69.5277,76.9898,1287500,587500,100,5,0.952,0.696,yes,yes,yes,no,3,3886.3,11659,1,thin,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,mk: it seems there are also moving floes
-39,barents_kara_seas,2017-05-26,aqua,2017-05-26 6:21:54,69.5277,76.9898,1287500,587500,100,5,0.952,0.696,yes,yes,yes,no,2,5742.5,11485,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,mk: it seems there are also moving floes; dw: false color image missing
-40,barents_kara_seas,2007-09-12,aqua,2007-09-12 5:35:32,12.7575,81.1491,812500,-512500,100,9,0.6,0.696,yes,no,no,yes,0,0,0,0.8,scattered,yes,,,yes,daniel,minki,,ashfaq,daniel,,,,,yes,no ice - check data
-40,barents_kara_seas,2007-09-12,terra,2007-09-12 13:23:14,12.7575,81.1491,812500,-512500,100,9,0.6,0.696,yes,no,no,yes,0,0,0,0.9,scattered,yes,,,yes,daniel,minki,,ashfaq,daniel,,,,,yes,no ice - check data
-41,barents_kara_seas,2015-06-18,aqua,2015-06-18 6:45:55,78.5842,72.8108,1562500,1037500,100,6,1,0.733,no,no,no,no,0,0,0,1,scattered,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-41,barents_kara_seas,2015-06-18,terra,2015-06-18 6:26:54,78.5842,72.8108,1562500,1037500,100,6,1,0.733,no,no,no,no,0,0,0,1,scattered,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-42,barents_kara_seas,2021-09-10,aqua,2021-09-10 3:06:07,83.9910,80.6668,787500,637500,100,9,0.6,0.523,yes,no,no,yes,0,0,0,0.9,scattered,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-42,barents_kara_seas,2021-09-10,terra,2021-09-10 7:33:30,83.9910,80.6668,787500,637500,100,9,0.6,0.523,no,no,no,no,0,0,0,1,opaque,no,,,yes,daniel,minki,,ashfaq,,,,,,yes,
-43,beaufort_sea,2019-08-13,aqua,2019-08-13 16:12:48,-154.6986,80.0961,-1012500,362500,100,8,1,0.850,yes,no,yes,yes,113,96.3,10878,0.4,thin,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,
-43,beaufort_sea,2019-08-13,terra,2019-08-13 0:55:04,-154.6986,80.0961,-1012500,362500,100,8,1,0.850,yes,no,yes,yes,8,177.2,1418,0.9,thin,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,aa: might be more floes in the upper half of the image (dmw: floe boundaries there are too unclear to label confidently)
-44,beaufort_sea,2020-08-08,terra,2020-08-08 22:16:55,-150.1799,74.6649,-1612500,437500,100,8,1,0.644,yes,no,yes,yes,5,110.2,551,1,opaque,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,no,Ice floe-visible; changed cloud fraction to 0.7
-44,beaufort_sea,2020-08-08,aqua,2020-08-08 20:59:07,-150.1799,74.6649,-1612500,437500,100,8,1,0.644,yes,no,yes,no,1,140,140,0.7,opaque,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,Ice floe-visible
-45,beaufort_sea,2017-09-25,aqua,2017-09-25 20:10:30,-148.0791,78.3111,-1237500,287500,100,9,0.6,0.563,yes,no,no,yes,0,0,0,0.7,scattered,yes,,,no,daniel,minki,,ashfaq,daniel,,no,,,no,
-45,beaufort_sea,2017-09-25,terra,2017-09-25 23:05:30,-148.0791,78.3111,-1237500,287500,100,9,0.6,0.563,no,no,no,yes,0,0,0,0.9,thick,no,,,yes,daniel,minki,,ashfaq,,,no,,,no,
-46,beaufort_sea,2020-07-08,terra,2020-07-08 21:22:37,-142.5729,70.0574,-2162500,287500,100,7,1,0.476,yes,no,yes,yes,4,102.8,411,0.3,scattered,yes,,,no,daniel,minki,emma,daniel,daniel,,yes,light,,no,
-46,beaufort_sea,2020-07-08,aqua,2020-07-08 21:40:28,-142.5729,70.0574,-2162500,287500,100,7,1,0.476,yes,no,yes,yes,3,99.3,298,0.3,scattered,yes,,,no,daniel,minki,emma,daniel,daniel,,yes,light,,no,
-47,beaufort_sea,2022-03-02,terra,2022-03-02 21:51:10,-141.3402,70.3343,-2137500,237500,100,3,1,0.887,yes,yes,yes,yes,20,539.3,10786,0.8,opaque,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-47,beaufort_sea,2022-03-02,aqua,2022-03-02 20:39:08,-141.3402,70.3343,-2137500,237500,100,3,1,0.887,yes,yes,yes,yes,9,311.8,2806,0.9,opaque,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,light,,no,
-48,beaufort_sea,2021-04-27,terra,2021-04-27 21:39:14,-140.6122,70.1346,-2162500,212500,100,4,1,0.869,yes,yes,yes,yes,50,391.8,19592,0,none,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,yes,
-48,beaufort_sea,2021-04-27,aqua,2021-04-27 21:58:39,-140.6122,70.1346,-2162500,212500,100,4,1,0.869,yes,yes,yes,yes,40,400.2,16007,0,none,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,yes,
-49,beaufort_sea,2016-03-05,terra,2016-03-05 21:34:51,-140.5485,69.9115,-2187500,212500,100,3,1,0.889,yes,yes,yes,yes,16,311.7,4987,0.7,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,light,,no,
-49,beaufort_sea,2016-03-05,aqua,2016-03-05 21:52:57,-140.5485,69.9115,-2187500,212500,100,3,1,0.889,yes,yes,yes,yes,15,327.5,4912,0.7,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,light,,no,
-50,beaufort_sea,2007-09-02,terra,2007-09-02 21:03:58,-139.7334,71.9660,-1962500,162500,100,9,0.48,0.362,yes,no,yes,yes,9,741.7,6675,0.9,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-50,beaufort_sea,2007-09-02,aqua,2007-09-02 21:22:03,-139.7334,71.9660,-1962500,162500,100,9,0.48,0.362,yes,no,yes,yes,7,361.3,2529,0.9,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-51,beaufort_sea,2010-09-25,aqua,2010-09-25 20:41:04,-139.5538,76.9737,-1412500,112500,100,9,1,0.814,yes,no,yes,no,3,115.7,347,0.8,scattered,no,,,no,daniel,minki,ethan,daniel,,,yes,heavy,,no,
-51,beaufort_sea,2010-09-25,terra,2010-09-25 21:57:23,-139.5538,76.9737,-1412500,112500,100,9,1,0.814,yes,no,yes,yes,2,54.5,109,0.8,scattered,no,,,no,daniel,minki,ethan,daniel,,,yes,heavy,,no,
-52,beaufort_sea,2021-06-24,aqua,2021-06-24 20:57:21,-137.3718,70.6605,-2112500,87500,100,6,0.56,0.647,yes,no,yes,yes,3,96.3,289,0.9,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,
-52,beaufort_sea,2021-06-24,terra,2021-06-24 20:36:47,-137.3718,70.6605,-2112500,87500,100,6,0.56,0.647,yes,no,no,yes,0,0,0,0.9,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,
-53,beaufort_sea,2021-07-18,aqua,2021-07-18 21:46:36,-136.7570,71.3424,-2037500,62500,100,7,0.92,0.781,yes,no,yes,yes,4,142.5,570,0.9,opaque,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,
-53,beaufort_sea,2021-07-18,terra,2021-07-18 21:25:08,-136.7570,71.3424,-2037500,62500,100,7,0.92,0.781,yes,no,yes,yes,5,132.2,661,0.9,opaque,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-54,beaufort_sea,2015-05-16,terra,2015-05-16 20:34:00,-136.6748,70.4441,-2137500,62500,100,5,1,0.682,yes,no,yes,yes,82,348.9,28608,0,none,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,
-54,beaufort_sea,2015-05-16,aqua,2015-05-16 20:52:00,-136.6748,70.4441,-2137500,62500,100,5,1,0.682,yes,no,yes,yes,85,308.6,26227,0,none,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,
-55,beaufort_sea,2007-04-24,terra,2007-04-24 20:33:23,-133.3252,70.4441,-2137500,-62500,100,4,1,0.850,yes,yes,yes,yes,15,1071.3,16070,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-55,beaufort_sea,2007-04-24,aqua,2007-04-24 20:51:24,-133.3252,70.4441,-2137500,-62500,100,4,1,0.850,yes,yes,yes,yes,14,926.4,12969,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-56,beaufort_sea,2022-05-23,terra,2022-05-23 19:58:18,-132.6829,70.2121,-2162500,-87500,100,5,1,0.907,yes,yes,yes,yes,67,438,29348,0.2,thin,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,light,,no,
-56,beaufort_sea,2022-05-23,aqua,2022-05-23 20:18:38,-132.6829,70.2121,-2162500,-87500,100,5,1,0.907,yes,yes,yes,yes,62,434.8,26955,0.3,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,light,,no,
-57,beaufort_sea,2015-04-28,aqua,2015-04-28 21:04:43,-132.5998,70.8849,-2087500,-87500,100,4,1,0.738,yes,yes,yes,yes,13,647.8,8421,1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,
-57,beaufort_sea,2015-04-28,terra,2015-04-28 20:45:42,-132.5998,70.8849,-2087500,-87500,100,4,1,0.738,yes,yes,yes,yes,10,705.5,7055,1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,
-58,beaufort_sea,2019-08-08,terra,2019-08-08 22:04:05,-131.3987,73.5753,-1787500,-112500,100,8,1,0.675,yes,no,yes,yes,5,796,3980,0.9,scattered,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-58,beaufort_sea,2019-08-08,aqua,2019-08-08 20:45:37,-131.3987,73.5753,-1787500,-112500,100,8,1,0.675,yes,no,yes,yes,2,1419,2838,0.9,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-59,beaufort_sea,2017-05-11,aqua,2017-05-11 20:14:25,-129.9279,70.6022,-2112500,-187500,100,5,1,0.862,yes,yes,no,yes,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-59,beaufort_sea,2017-05-11,terra,2017-05-11 21:34:18,-129.9279,70.6022,-2112500,-187500,100,5,1,0.862,yes,yes,no,yes,0,0,0,1,thin,no,,,yes,daniel,minki,,ashfaq,,,,,,no,dmw: too much cloud cover over the water
-60,beaufort_sea,2019-03-19,aqua,2019-03-19 20:33:12,-129.1176,71.0280,-2062500,-212500,100,3,1,0.924,no,no,no,no,0,0,0,1,thick,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-60,beaufort_sea,2019-03-19,terra,2019-03-19 20:14:49,-129.1176,71.0280,-2062500,-212500,100,3,1,0.924,no,no,no,no,0,0,0,1,thick,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-61,beaufort_sea,2008-06-13,terra,2008-06-13 22:10:03,-128.9667,75.7981,-1537500,-162500,100,6,1,0.584,yes,no,yes,yes,59,1091.1,64375,0.5,thin,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,light,,yes,
-61,beaufort_sea,2008-06-13,aqua,2008-06-13 19:14:55,-128.9667,75.7981,-1537500,-162500,100,6,1,0.584,yes,no,yes,yes,28,1973.2,55251,0.3,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,
-62,beaufort_sea,2011-06-08,terra,2011-06-08 20:20:17,-128.4312,71.0036,-2062500,-237500,100,6,1,0.377,yes,yes,yes,yes,42,208.9,8773,0.2,scattered,yes,,,no,daniel,minki,minki,daniel,daniel,,yes,moderate,,no,removed labeled floes that were too small or too similar to clouds
-62,beaufort_sea,2011-06-08,aqua,2011-06-08 20:38:33,-128.4312,71.0036,-2062500,-237500,100,6,1,0.377,yes,yes,yes,yes,41,190.2,7799,0.2,scattered,yes,,,no,daniel,minki,minki,daniel,daniel,,yes,moderate,,no,removed labeled floes that were too small or too similar to clouds
-63,beaufort_sea,2007-07-11,terra,2007-07-11 20:44:14,-128.1572,75.5467,-1562500,-187500,100,7,1,0.815,yes,no,yes,yes,113,883.4,99823,0.1,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,
-63,beaufort_sea,2007-07-11,aqua,2007-07-11 19:26:11,-128.1572,75.5467,-1562500,-187500,100,7,1,0.815,yes,no,yes,yes,113,878.2,99236,0.1,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,aa: more floes can be identified but the best one so far!
-64,bering_chukchi_seas,2015-07-16,aqua,2015-07-16 22:01:04,-167.0472,73.3682,-1537500,962500,100,7,0.56,0.455,yes,no,no,yes,0,0,0,0.8,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,dw: floes too small to label
-64,bering_chukchi_seas,2015-07-16,terra,2015-07-16 23:20:21,-167.0472,73.3682,-1537500,962500,100,7,0.56,0.455,yes,no,no,yes,0,0,0,0.8,thin,no,,,yes,daniel,minki,,ashfaq,,,,,,no,dw: floes too small to label
-65,bering_chukchi_seas,2008-05-07,aqua,2008-05-07 0:43:22,-178.3540,62.1340,-2237500,2112500,100,5,1,0.791,yes,no,yes,no,4,1166,4664,1,opaque,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,aa: more ice floes can be identified
-65,bering_chukchi_seas,2008-05-07,terra,2008-05-07 23:34:48,-178.3540,62.1340,-2237500,2112500,100,5,1,0.791,yes,no,yes,no,6,731.5,4389,1,opaque,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-66,bering_chukchi_seas,2011-03-19,aqua,2011-03-19 0:07:29,-177.3524,62.2707,-2262500,2062500,100,3,0.76,0.577,no,no,no,no,0,0,0,1,opaque,no,,,no,ethan,daniel,,ashfaq,,,,,,no,
-66,bering_chukchi_seas,2011-03-19,terra,2011-03-19 22:57:32,-177.3524,62.2707,-2262500,2062500,100,3,0.76,0.577,no,no,no,no,0,0,0,0.9,opaque,no,,,no,ethan,daniel,,ashfaq,,,,,,no,Changed cloud fraction from 0.8 to 0.9
-67,bering_chukchi_seas,2008-06-23,aqua,2008-06-23 0:02:46,-175.1634,68.9406,-1762500,1487500,100,6,0.72,0.511,yes,no,yes,yes,80,158.3,12665,0.9,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,
-67,bering_chukchi_seas,2008-06-23,terra,2008-06-23 22:50:12,-175.1634,68.9406,-1762500,1487500,100,6,0.72,0.511,yes,no,yes,yes,44,147.9,6508,0.6,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,
-68,bering_chukchi_seas,2015-03-20,aqua,2015-03-20 1:08:55,-173.0888,63.3487,-2312500,1812500,100,3,1,0.602,yes,no,yes,yes,28,601.1,16830,0.9,thin,no,,,no,ethan,daniel,daniel,ashfaq,,,yes,light,,yes,Reduced cloud fraction from 1 to 0.9. No landfast ice. Image quality poor.; aa: is that a huge floe on top?
-68,bering_chukchi_seas,2015-03-20,terra,2015-03-20 23:58:45,-173.0888,63.3487,-2312500,1812500,100,3,1,0.602,yes,no,yes,yes,44,300.2,13209,0.9,thin,no,,,yes,ethan,daniel,daniel,ashfaq,,,yes,light,,yes,Reduced cloud fraction from 1 to 0.9. No landfast ice. Image quality poor.
-69,bering_chukchi_seas,2013-04-23,aqua,2013-04-23 0:21:00,-172.8038,58.2386,-2787500,2162500,100,4,0.8,0.682,yes,no,yes,yes,6,81,486,0.7,thin,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,moderate,,yes,No landfast ice visible. Reduced cloud fraction from 1 to 0.7
-69,bering_chukchi_seas,2013-04-23,terra,2013-04-23 23:11:00,-172.8038,58.2386,-2787500,2162500,100,4,0.8,0.682,yes,no,yes,yes,0,0,0,0.8,thin,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,heavy,,no,No landfast ice visible. Reduced cloud fraction from 1 to 0.8
-70,bering_chukchi_seas,2012-06-07,terra,2012-06-07 23:09:46,-172.1786,60.6539,-2587500,1962500,100,6,1,0.456,yes,yes,yes,yes,83,302.4,25101,1,opaque,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,moderate,,no,
-70,bering_chukchi_seas,2012-06-07,aqua,2012-06-07 0:18:35,-172.1786,60.6539,-2587500,1962500,100,6,1,0.456,no,no,no,no,1,31,31,0.8,thin,no,,,no,ethan,daniel,daniel,ashfaq,,,yes,heavy,,no,
-71,bering_chukchi_seas,2009-05-23,terra,2009-05-23 23:05:00,-171.1796,61.8245,-2512500,1837500,100,5,1,0.530,yes,yes,yes,yes,31,85.7,2656,1,thin,yes,,,no,ethan,daniel,emma,daniel,daniel,,yes,none,,no,"Changed cloud frac from 0 to 0.1, none to thin; aa: (320, 140)"
-71,bering_chukchi_seas,2009-05-23,aqua,2009-05-23 0:17:00,-171.1796,61.8245,-2512500,1837500,100,5,1,0.530,yes,yes,yes,yes,14,135.9,1902,0.1,thin,no,,,no,ethan,daniel,emma,daniel,,,yes,moderate,,no,
-72,bering_chukchi_seas,2008-04-18,aqua,2008-04-18 0:11:17,-169.7731,58.6084,-2862500,1987500,100,4,0.96,0.819,no,no,no,no,0,0,0,1,opaque,no,,,no,ethan,daniel,,ashfaq,,,,,,no,
-72,bering_chukchi_seas,2008-04-18,terra,2008-04-18 23:04:34,-169.7731,58.6084,-2862500,1987500,100,4,0.96,0.819,no,no,no,no,0,0,0,1,opaque,no,,,no,ethan,daniel,,ashfaq,,,,,,no,
-73,bering_chukchi_seas,2012-05-13,terra,2012-05-13 23:15:45,-169.1392,61.9700,-2562500,1737500,100,5,1,0.657,yes,no,yes,no,9,857.2,7715,1,thin,no,,,no,ethan,daniel,daniel,ashfaq,,,yes,heavy,,no,
-73,bering_chukchi_seas,2012-05-13,aqua,2012-05-13 23:30:03,-169.1392,61.9700,-2562500,1737500,100,5,1,0.657,yes,no,yes,no,7,971.6,6801,1,thin,no,,,no,ethan,daniel,daniel,ashfaq,,,yes,heavy,,no,"Ice floes are actually visible here. Add to floe labeling.; aa: (200, 275)"
-74,bering_chukchi_seas,2013-08-17,aqua,2013-08-17 23:02:02,-168.3664,73.1239,-1537500,1012500,100,8,0.56,0.403,no,no,no,yes,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-74,bering_chukchi_seas,2013-08-17,terra,2013-08-17 22:42:37,-168.3664,73.1239,-1537500,1012500,100,8,0.56,0.403,no,no,no,yes,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-75,bering_chukchi_seas,2012-05-23,terra,2012-05-23 22:14:11,-168.3566,62.9992,-2487500,1637500,100,5,0.957,0.452,yes,yes,yes,yes,15,131.9,1979,1,thin,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,moderate,,no,
-75,bering_chukchi_seas,2012-05-23,aqua,2012-05-23 22:29:13,-168.3566,62.9992,-2487500,1637500,100,5,0.957,0.452,yes,yes,yes,yes,9,135.7,1221,1,thin,no,,,yes,ethan,daniel,daniel,ashfaq,,,yes,heavy,,no,
-76,bering_chukchi_seas,2016-04-15,aqua,2016-04-15 23:23:57,-165.9638,60.3738,-2812500,1687500,100,4,0.833,0.577,yes,yes,no,yes,0,0,0,0.8,scattered,yes,,,no,ethan,daniel,,ashfaq,daniel,,,heavy,,no,"Reduced cloud frac from 1 to 0.8, cloud type to scattered. No floes visible."
-76,bering_chukchi_seas,2016-04-15,terra,2016-04-15 23:10:03,-165.9638,60.3738,-2812500,1687500,100,4,0.833,0.577,yes,yes,no,yes,0,0,0,0.8,scattered,yes,,,no,ethan,daniel,,ashfaq,daniel,,,heavy,,no,"Reduced cloud frac from 1 to 0.8, cloud type to scattered. No floes visible."
-77,bering_chukchi_seas,2018-07-23,aqua,2018-07-23 22:56:05,-165.4464,72.5955,-1637500,962500,100,7,0.64,0.466,yes,no,yes,yes,9,136.9,1232,0.4,thin,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,none,,no,No landfast ice visible.
-77,bering_chukchi_seas,2018-07-23,terra,2018-07-23 22:37:51,-165.4464,72.5955,-1637500,962500,100,7,0.64,0.466,yes,no,yes,yes,6,200.5,1203,0.5,thin,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,none,,no,No landfast ice visible.
-78,bering_chukchi_seas,2019-03-04,aqua,2019-03-04 22:54:12,-165.1960,66.6835,-2212500,1287500,100,3,1,0.436,no,yes,no,yes,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-78,bering_chukchi_seas,2019-03-04,terra,2019-03-04 22:38:02,-165.1960,66.6835,-2212500,1287500,100,3,1,0.436,no,yes,no,yes,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-79,bering_chukchi_seas,2011-06-14,aqua,2011-06-14 23:19:15,-164.9696,71.8975,-1712500,987500,100,6,0.92,0.717,yes,no,no,no,0,0,0,1,scattered,no,,,no,daniel,minki,,ashfaq,,,,,,no,"dw: some likely ice visible, edges too indistinct to label"
-79,bering_chukchi_seas,2011-06-14,terra,2011-06-14 23:00:31,-164.9696,71.8975,-1712500,987500,100,6,0.92,0.717,yes,no,no,no,0,0,0,1,scattered,no,,,no,daniel,minki,,ashfaq,,,,,,no,"dw: some likely ice visible, edges too indistinct to label"
-80,bering_chukchi_seas,2020-08-14,aqua,2020-08-14 22:00:43,-164.2914,73.8300,-1537500,862500,100,8,0.44,0.400,yes,no,yes,yes,10,75.9,759,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-80,bering_chukchi_seas,2020-08-14,terra,2020-08-14 23:18:52,-164.2914,73.8300,-1537500,862500,100,8,0.44,0.400,yes,no,yes,yes,8,66.5,532,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,aa: missing detected floes from its Aqua counterpart (dmw: floes are either too small or too obscured to label)
-81,bering_chukchi_seas,2020-06-28,aqua,2020-06-28 22:42:54,-164.2612,71.5059,-1762500,987500,100,6,0.84,0.594,yes,no,yes,yes,70,168.4,11791,0.3,thin,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,light,,no,No landfast ice visible.
-81,bering_chukchi_seas,2020-06-28,terra,2020-06-28 22:24:15,-164.2612,71.5059,-1762500,987500,100,6,0.84,0.594,yes,no,yes,yes,60,171.8,10307,0.3,opaque,yes,,,no,ethan,daniel,daniel,ashfaq,daniel,,yes,light,,no,No landfast ice visible.
-82,bering_chukchi_seas,2015-07-12,aqua,2015-07-12 22:25:21,-163.1416,73.2348,-1612500,862500,100,7,0.72,0.579,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-82,bering_chukchi_seas,2015-07-12,terra,2015-07-12 23:44:40,-163.1416,73.2348,-1612500,862500,100,7,0.72,0.579,no,no,no,no,0,0,0,1,opaque,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-83,bering_chukchi_seas,2018-07-26,aqua,2018-07-26 21:48:52,-161.7371,72.9378,-1662500,837500,100,7,0.96,0.497,yes,no,yes,yes,17,296.1,5034,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-83,bering_chukchi_seas,2018-07-26,terra,2018-07-26 23:08:16,-161.7371,72.9378,-1662500,837500,100,7,0.96,0.497,yes,no,yes,yes,19,216.7,4118,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-84,bering_chukchi_seas,2007-07-21,aqua,2007-07-21 21:41:40,-162.0875,73.1393,-1637500,837500,100,7,0.52,0.378,yes,no,yes,yes,3,114,342,0.9,thin,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,yes,
-84,bering_chukchi_seas,2007-07-21,terra,2007-07-21 23:00:50,-162.0875,73.1393,-1637500,837500,100,7,0.52,0.378,yes,no,yes,yes,3,79.7,239,0.9,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,yes,
-85,east_siberian_sea,2009-09-03,aqua,2009-09-03 21:53:09,-177.6141,78.2797,-937500,862500,100,9,1,0.493,no,no,no,no,0,0,0,0.9,opaque,no,,,no,minki,emma,,ashfaq,,,,,,no,
-85,east_siberian_sea,2009-09-03,terra,2009-09-03 1:39:23,-177.6141,78.2797,-937500,862500,100,9,1,0.493,no,no,no,no,0,0,0,0.9,opaque,no,,,no,minki,emma,,ashfaq,,,,,,no,
-86,east_siberian_sea,2006-09-27,terra,2006-09-27 0:01:28,-173.5956,74.0076,-1362500,1087500,100,9,0.96,0.523,yes,no,yes,yes,2,97.5,195,0.9,opaque,no,,,no,minki,emma,daniel,ashfaq,,,yes,none,,no,one or two floes visible
-86,east_siberian_sea,2006-09-27,aqua,2006-09-27 23:26:30,-173.5956,74.0076,-1362500,1087500,100,9,0.96,0.523,no,no,no,yes,0,0,0,0.6,scattered,no,,,no,minki,emma,daniel,ashfaq,,,yes,none,,no,obscured
-87,east_siberian_sea,2018-08-28,aqua,2018-08-28 22:32:55,-173.4181,77.2378,-1087500,862500,100,8,1,0.427,yes,no,yes,yes,1,76,76,0.7,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,moderate,,no,
-87,east_siberian_sea,2018-08-28,terra,2018-08-28 0:45:34,-173.4181,77.2378,-1087500,862500,100,8,1,0.427,no,no,no,no,0,0,0,0.9,opaque,no,,,no,minki,emma,daniel,ashfaq,,,yes,heavy,,no,
-88,east_siberian_sea,2014-08-08,terra,2014-08-08 23:56:00,-172.2597,73.1546,-1462500,1112500,100,8,0.8,0.552,yes,no,no,yes,0,0,0,0.9,thin,yes,,,yes,minki,emma,,ashfaq,daniel,,,,,no,"es: changed artifacts no to yes, dw: floe boundaries not clear enough to label"
-88,east_siberian_sea,2014-08-08,aqua,2014-08-08 22:38:00,-172.2597,73.1546,-1462500,1112500,100,8,0.8,0.552,yes,no,no,yes,0,0,0,0.1,thin,no,,,no,minki,emma,,ashfaq,,,,,,no,"es: changed cloud fraction from 0.1 to 0.9, , dw: floe boundaries not clear enough to label"
-89,east_siberian_sea,2014-05-11,aqua,2014-05-11 1:20:00,146.8644,76.0355,-312500,1487500,100,5,1,0.777,yes,yes,no,yes,0,0,0,0.7,opaque,yes,,,no,minki,emma,,ashfaq,daniel,,,,,no,dw: sea ice floes are all sub-pixel resolution
-89,east_siberian_sea,2014-05-11,terra,2014-05-11 2:37:00,146.8644,76.0355,-312500,1487500,100,5,1,0.777,yes,yes,no,yes,0,0,0,0.7,opaque,yes,,,no,minki,emma,,ashfaq,daniel,,,,,no,"aa: (380, 240)?"
-90,east_siberian_sea,2015-07-16,aqua,2015-07-16 0:36:45,147.3554,77.6429,-287500,1312500,100,7,1,0.597,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-90,east_siberian_sea,2015-07-16,terra,2015-07-16 3:32:06,147.3554,77.6429,-287500,1312500,100,7,1,0.597,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-91,east_siberian_sea,2016-05-25,aqua,2016-05-25 1:12:38,148.2665,75.4926,-362500,1537500,100,5,1,0.734,yes,yes,no,no,0,0,0,0.9,opaque,no,,,no,minki,emma,,ashfaq,,,,,,no,"with this and a few others, had to check QGIS and worldview to see if it was landfast ice"
-91,east_siberian_sea,2016-05-25,terra,2016-05-25 2:30:52,148.2665,75.4926,-362500,1537500,100,5,1,0.734,yes,yes,no,no,0,0,0,0.9,opaque,no,,,no,minki,emma,,ashfaq,,,,,,no,aa: manual label looks quite strange compared to the true and false color image
-92,east_siberian_sea,2020-03-03,aqua,2020-03-03 1:00:05,148.9406,73.3495,-437500,1762500,100,3,1,0.927,yes,yes,no,no,0,0,0,1,opaque,no,,,yes,minki,emma,,ashfaq,,,,,,no,Rounded 0.95 up to 1; changed artifacts to yes (es) also can't really see any ice? but leaving minki's comments since you can see ice in the terra one ?
-92,east_siberian_sea,2020-03-03,terra,2020-03-03 2:18:53,148.9406,73.3495,-437500,1762500,100,3,1,0.927,yes,yes,no,no,0,0,0,1,opaque,no,,,no,minki,emma,,ashfaq,,,,,,no,Rounded 0.95 up to 1
-93,east_siberian_sea,2018-04-22,terra,2018-04-22 2:24:43,150.4993,75.8202,-412500,1487500,100,4,1,0.940,yes,yes,yes,yes,77,487.5,37540,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,checked on map. patch of ice at top of image is landfast ice. near island.
-93,east_siberian_sea,2018-04-22,aqua,2018-04-22 1:07:10,150.4993,75.8202,-412500,1487500,100,4,1,0.940,yes,yes,yes,yes,74,480.4,35553,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,checked on map. patch of ice at top of image is landfast ice. near island.
-94,east_siberian_sea,2015-06-30,aqua,2015-06-30 0:36:19,150.6422,75.1025,-437500,1562500,100,6,1,0.687,no,no,no,no,0,0,0,0.9,opaque,no,,,yes,minki,emma,,ashfaq,,,,,,no,changed cloud_category from thick to opaque es
-94,east_siberian_sea,2015-06-30,terra,2015-06-30 1:54:27,150.6422,75.1025,-437500,1562500,100,6,1,0.687,no,no,no,no,0,0,0,0.9,opaque,no,,,yes,minki,emma,,ashfaq,,,,,,no,changed cloud_category from thick to opaque es; aa: manual label looks quite strange compared to the true and false color image
-95,east_siberian_sea,2022-05-20,terra,2022-05-20 2:56:24,151.1328,75.5395,-437500,1512500,100,5,1,0.926,yes,yes,yes,yes,95,245.1,23287,0.8,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,moderate,,no,
-95,east_siberian_sea,2022-05-20,aqua,2022-05-20 1:41:39,151.1328,75.5395,-437500,1512500,100,5,1,0.926,yes,yes,yes,yes,63,313.7,19763,0.8,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,moderate,,no,"aa: (100, 350)"
-96,east_siberian_sea,2014-04-27,aqua,2014-04-27 1:06:56,152.2717,75.6919,-462500,1487500,100,4,1,0.914,no,no,no,no,0,0,0,0.8,opaque,no,,,no,minki,emma,,ashfaq,,,,,,yes,changed cloud_category from thick to opaque es
-96,east_siberian_sea,2014-04-27,terra,2014-04-27 2:23:50,152.2717,75.6919,-462500,1487500,100,4,1,0.914,no,no,no,no,0,0,0,0.8,opaque,no,,,no,minki,emma,,ashfaq,,,,,,yes,changed cloud_category from thick to opaque es
-97,east_siberian_sea,2006-06-11,terra,2006-06-11 2:53:58,154.5108,74.5432,-562500,1587500,100,6,1,0.686,yes,yes,yes,yes,27,828.2,22362,0.8,thin,yes,,,no,minki,emma,daniel,ashfaq,daniel,,yes,moderate,,no,
-97,east_siberian_sea,2006-06-11,aqua,2006-06-11 1:34:46,154.5108,74.5432,-562500,1587500,100,6,1,0.686,yes,yes,yes,yes,21,1117.2,23461,0.5,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,heavy,,no,
-98,east_siberian_sea,2019-06-15,terra,2019-06-15 2:54:00,154.9424,76.1936,-512500,1412500,100,6,1,0.713,yes,no,yes,yes,44,356.3,15678,0.9,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,moderate,,no,changed visible_sea_ice to yes es
-98,east_siberian_sea,2019-06-15,aqua,2019-06-15 1:37:00,154.9424,76.1936,-512500,1412500,100,6,1,0.713,yes,no,yes,yes,36,420.7,15144,0.9,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,moderate,,no,changed visible_sea_ice to yes es; aa: more floes can be detecetd on top right regions
-99,east_siberian_sea,2007-07-23,terra,2007-07-23 3:00:19,158.8187,76.0654,-612500,1387500,100,7,1,0.500,yes,no,yes,yes,8,433.4,3467,0.8,thin,yes,,,yes,minki,emma,daniel,ashfaq,daniel,,yes,light,,no,"es: changed cloud fraction from 0.3 to 0.5; dw: labeled a few objects, but this is new ice and is very early in the formation stages."
-99,east_siberian_sea,2007-07-23,aqua,2007-07-23 0:04:34,158.8187,76.0654,-612500,1387500,100,7,1,0.500,yes,no,yes,yes,5,447.2,2236,0.5,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,light,,no,"patches of ice, may or may not actually be floes. dw: labeled some objects that seem distinct, but they are borderline"
-100,east_siberian_sea,2007-03-26,terra,2007-03-26 1:17:27,165.0378,70.5863,-1062500,1837500,100,3,1,0.927,yes,yes,yes,no,13,422,5486,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,checked on map. close enough to Russian coast that I assume the visible ice sheet is landfast ice
-100,east_siberian_sea,2007-03-26,aqua,2007-03-26 1:35:35,165.0378,70.5863,-1062500,1837500,100,3,1,0.927,yes,yes,yes,no,13,412.3,5360,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,checked on map. close enough to Russian coast that I assume the visible ice sheet is landfast ice
-101,east_siberian_sea,2020-03-30,aqua,2020-03-30 0:40:14,168.9705,70.5625,-1187500,1762500,100,3,1,0.895,yes,no,no,no,0,0,0,1,opaque,no,,,no,minki,emma,,ashfaq,,,,,,no,"Rounded 0.95 up to 1; dw: changed visible floes to no since floes to heavily obscured to confidently label; aa: I agree, I first also thought those two are visible floes"
-101,east_siberian_sea,2020-03-30,terra,2020-03-30 0:22:17,168.9705,70.5625,-1187500,1762500,100,3,1,0.895,yes,no,no,no,0,0,0,1,opaque,no,,,no,minki,emma,,ashfaq,,,,,,no,Rounded 0.95 up to 1; dw: changed visible floes to no since floes to heavily obscured to confidently label
-102,east_siberian_sea,2022-07-02,aqua,2022-07-02 1:14:31,155.0136,71.6093,-687500,1887500,100,7,1,0.855,no,no,no,yes,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-102,east_siberian_sea,2022-07-02,terra,2022-07-02 0:59:18,155.0136,71.6093,-687500,1887500,100,7,1,0.855,no,no,no,yes,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-103,east_siberian_sea,2010-09-29,terra,2010-09-29 1:46:01,170.8584,75.6919,-912500,1262500,100,9,1,0.855,yes,no,no,yes,1,131,131,0.8,opaque,no,,,no,minki,emma,emma,daniel,,,yes,light,,no,
-103,east_siberian_sea,2010-09-29,aqua,2010-09-29 23:34:02,170.8584,75.6919,-912500,1262500,100,9,1,0.855,no,no,no,no,0,0,0,0.7,opaque,no,,,yes,minki,emma,emma,daniel,,,yes,heavy,,no,added floe that was marked in the terra image
-104,east_siberian_sea,2017-04-17,terra,2017-04-17 0:58:28,174.3363,70.3447,-1362500,1662500,100,4,1,0.890,yes,yes,yes,yes,127,420.8,53443,0.2,thin,yes,,,no,minki,emma,daniel,ashfaq,daniel,,yes,light,,yes,
-104,east_siberian_sea,2017-04-17,aqua,2017-04-17 1:16:39,174.3363,70.3447,-1362500,1662500,100,4,1,0.890,yes,yes,yes,yes,119,439.3,52277,0.2,thin,yes,,,no,minki,emma,daniel,ashfaq,daniel,,yes,light,,yes,aa: a few floes are clearer here compared to its Aqua counterpart
-105,east_siberian_sea,2018-08-09,aqua,2018-08-09 23:40:32,176.1432,75.5178,-1037500,1187500,100,8,1,0.729,yes,no,yes,yes,5,229.6,1148,0.1,thin,no,,,no,minki,emma,daniel,ashfaq,,,yes,none,,no,Rounded 0.05 up to 0.1; aa: I think the top center one is cloud
-105,east_siberian_sea,2018-08-09,terra,2018-08-09 0:15:45,176.1432,75.5178,-1037500,1187500,100,8,1,0.729,yes,no,yes,yes,0,0,0,0.4,thin,no,,,yes,minki,emma,daniel,ashfaq,,,yes,moderate,,no,
-106,greenland_sea,2014-09-11,aqua,2014-09-11 10:55:00,-13.4310,78.7934,637500,-1037500,100,9,0.92,0.715,yes,yes,yes,yes,4,402.8,1611,0.9,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-106,greenland_sea,2014-09-11,terra,2014-09-11 13:49:00,-13.4310,78.7934,637500,-1037500,100,9,0.92,0.715,yes,yes,yes,yes,3,401.3,1204,0.9,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-107,greenland_sea,2021-05-06,terra,2021-05-06 13:18:55,-22.3062,69.5731,862500,-2062500,100,5,1,0.772,yes,yes,yes,yes,24,339.7,8153,0.9,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-107,greenland_sea,2021-05-06,aqua,2021-05-06 13:38:05,-22.3062,69.5731,862500,-2062500,100,5,1,0.772,yes,yes,yes,yes,21,335,7035,0.9,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-108,greenland_sea,2018-06-10,aqua,2018-06-10 13:20:56,-20.9245,72.3157,787500,-1762500,100,6,1,0.672,yes,yes,yes,yes,46,129.5,5956,0.6,thin,yes,,,no,minki,ellen,daniel,ashfaq,daniel,,yes,none,,no,"aa: very complicated image, but I think there is a flow in (320, 120)"
-108,greenland_sea,2018-06-10,terra,2018-06-10 13:03:04,-20.9245,72.3157,787500,-1762500,100,6,1,0.672,yes,yes,yes,yes,47,118.1,5550,0.6,thin,yes,,,no,minki,ellen,daniel,ashfaq,daniel,,yes,none,,no,
-109,greenland_sea,2022-07-28,aqua,2022-07-28 11:41:07,-16.8375,77.0949,662500,-1237500,100,7,1,0.759,yes,yes,yes,yes,21,236.4,4965,0.3,scattered,no,,,no,minki,ellen,daniel,ashfaq,,,yes,none,,no,"aa: (160, 110)"
-109,greenland_sea,2022-07-28,terra,2022-07-28 14:43:40,-16.8375,77.0949,662500,-1237500,100,7,1,0.759,yes,yes,yes,yes,10,194.6,1946,0.5,scattered,no,,,yes,minki,ellen,daniel,ashfaq,,,yes,light,,no,changed from 0.5 to 0.6
-110,greenland_sea,2017-08-05,terra,2017-08-05 14:19:59,-15.0378,78.7139,612500,-1062500,100,8,1,0.675,yes,yes,yes,yes,13,256.2,3330,1,thin,yes,,,no,minki,ellen,emma,daniel,daniel,,yes,moderate,,no,added floes
-110,greenland_sea,2017-08-05,aqua,2017-08-05 11:25:06,-15.0378,78.7139,612500,-1062500,100,8,1,0.675,yes,yes,yes,yes,26,229.8,5975,1,thin,no,,,no,minki,ellen,emma,daniel,,,yes,moderate,,no,added a few floes
-111,greenland_sea,2012-06-23,terra,2012-06-23 14:50:02,-14.2260,78.0885,662500,-1112500,100,6,1,0.805,yes,yes,yes,yes,57,376,21434,0.2,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,yes,
-111,greenland_sea,2012-06-23,aqua,2012-06-23 11:55:57,-14.2260,78.0885,662500,-1112500,100,6,1,0.805,yes,yes,yes,yes,48,423,20305,0.1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,yes,"aa: (300, 70)"
-112,greenland_sea,2012-04-04,terra,2012-04-04 13:12:48,-13.4732,73.9914,912500,-1487500,100,4,0.96,0.686,yes,no,yes,yes,82,295.5,24230,0.3,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,none,,no,
-112,greenland_sea,2012-04-04,aqua,2012-04-04 11:55:32,-13.4732,73.9914,912500,-1487500,100,4,0.96,0.686,yes,no,yes,yes,73,324.5,23689,0.3,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,none,,no,
-113,greenland_sea,2014-08-10,terra,2014-08-10 13:49:11,-12.4396,78.6720,662500,-1037500,100,8,0.68,0.628,yes,no,yes,yes,5,78.8,394,1,scattered,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,light,,no,aa: more floes can be detecetd in the same region where two are detected
-113,greenland_sea,2014-08-10,aqua,2014-08-10 10:55:03,-12.4396,78.6720,662500,-1037500,100,8,0.68,0.628,no,no,no,no,0,0,0,1,scattered,no,,,no,daniel,minki,,ashfaq,,,,,,no,aa: few floes are visible but strong presence of cloud might interfere with the confidence level
-114,greenland_sea,2022-09-19,aqua,2022-09-19 11:46:43,-11.4820,79.3721,637500,-962500,100,9,1,0.716,no,no,no,no,0,0,0,1,opaque,no,,,yes,minki,ellen,,ashfaq,,,,,,no,
-114,greenland_sea,2022-09-19,terra,2022-09-19 14:59:58,-11.4820,79.3721,637500,-962500,100,9,1,0.716,no,no,no,no,0,0,0,1,opaque,no,,,yes,minki,ellen,,ashfaq,,,,,,no,
-115,greenland_sea,2010-07-28,aqua,2010-07-28 11:07:10,-9.8061,76.6442,837500,-1187500,100,7,1,0.525,yes,no,yes,yes,47,145.2,6826,0.2,thin,no,,,no,minki,ellen,daniel,ashfaq,,,yes,light,,no,
-115,greenland_sea,2010-07-28,terra,2010-07-28 14:01:15,-9.8061,76.6442,837500,-1187500,100,7,1,0.525,yes,no,yes,yes,44,140.2,6168,0.3,thin,no,,,no,minki,ellen,daniel,ashfaq,,,yes,light,,no,
-116,greenland_sea,2006-06-16,terra,2006-06-16 14:43:02,-9.1302,80.7635,587500,-812500,100,6,1,0.644,yes,no,yes,no,26,655.5,17043,0.9,thin,no,,,no,minki,ellen,daniel,ashfaq,,,yes,heavy,,no,verified landfast ice via worldview; aa: that was such an elite catch!
-116,greenland_sea,2006-06-16,aqua,2006-06-16 10:10:23,-9.1302,80.7635,587500,-812500,100,6,1,0.644,yes,no,yes,yes,26,593.5,15430,1,thin,no,,,yes,minki,ellen,daniel,ashfaq,,,yes,moderate,,no,changed from 1 to 0.9
-117,greenland_sea,2008-09-01,terra,2008-09-01 13:54:51,-7.7218,80.3061,637500,-837500,100,9,1,0.435,yes,no,yes,yes,21,750.7,15764,1,thin,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,light,,no,dmw: floe split by artiface; floe outline represents estimate of true shape
-117,greenland_sea,2008-09-01,aqua,2008-09-01 9:24:26,-7.7218,80.3061,637500,-837500,100,9,1,0.435,yes,no,yes,yes,21,669.7,14063,0.9,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-118,greenland_sea,2015-04-30,terra,2015-04-30 13:55:37,-7.6404,76.5583,887500,-1162500,100,4,0.76,0.738,yes,no,yes,yes,7,1330.3,9312,0.9,scattered,no,,,no,minki,ellen,daniel,ashfaq,,,yes,heavy,,no,changed thin to scattered
-118,greenland_sea,2015-04-30,aqua,2015-04-30 11:01:26,-7.6404,76.5583,887500,-1162500,100,4,0.76,0.738,yes,no,yes,yes,3,1712.3,5137,0.9,scattered,no,,,no,minki,ellen,daniel,ashfaq,,,yes,heavy,,no,changed thin to scattered
-119,greenland_sea,2022-07-23,terra,2022-07-23 14:24:49,-4.8304,78.4105,812500,-962500,100,7,0.96,0.647,yes,no,yes,yes,3,209,627,0.8,opaque,no,,,yes,minki,ellen,ethan,daniel,,,yes,moderate,,no,
-119,greenland_sea,2022-07-23,aqua,2022-07-23 11:23:39,-4.8304,78.4105,812500,-962500,100,7,0.96,0.647,yes,no,yes,yes,1,352,352,0.7,opaque,no,,,no,minki,ellen,ethan,daniel,,,yes,moderate,,no,
-120,greenland_sea,2009-03-09,aqua,2009-03-09 10:34:46,-4.6987,78.0885,837500,-987500,100,3,0.88,0.725,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-120,greenland_sea,2009-03-09,terra,2009-03-09 13:25:09,-4.6987,78.0885,837500,-987500,100,3,0.88,0.725,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-121,greenland_sea,2012-04-06,terra,2012-04-06 12:59:20,-4.5739,77.7666,862500,-1012500,100,4,0.92,0.717,yes,no,yes,yes,72,579.1,41696,0.2,thin,yes,,,no,minki,ellen,daniel,ashfaq,daniel,,yes,none,,yes,
-121,greenland_sea,2012-04-06,aqua,2012-04-06 11:43:47,-4.5739,77.7666,862500,-1012500,100,4,0.92,0.717,yes,no,yes,yes,78,476.9,37197,0.2,thin,yes,,,no,minki,ellen,daniel,ashfaq,daniel,,yes,none,,yes,
-122,greenland_sea,2007-03-27,terra,2007-03-27 13:30:27,-2.4540,78.6026,837500,-912500,100,3,0.92,0.631,yes,no,yes,yes,19,304.1,5777,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-122,greenland_sea,2007-03-27,aqua,2007-03-27 10:36:19,-2.4540,78.6026,837500,-912500,100,3,0.92,0.631,yes,no,yes,yes,5,751.6,3758,0.8,scattered,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-123,greenland_sea,2015-05-13,aqua,2015-05-13 10:30:42,-2.3215,77.9569,887500,-962500,100,5,0.52,0.568,yes,no,yes,yes,0,0,0,0.7,thin,yes,,,no,minki,ellen,,ashfaq,daniel,,,moderate,,no,"aa: (40, 370) (dmw: fixed)"
-123,greenland_sea,2015-05-13,terra,2015-05-13 13:24:49,-2.3215,77.9569,887500,-962500,100,5,0.52,0.568,yes,no,yes,yes,0,0,0,0.7,thin,yes,,,no,minki,ellen,,ashfaq,daniel,,,moderate,,no,"aa: (40, 370), more floes can be detected (dmw: fixed)"
-124,greenland_sea,2016-08-11,terra,2016-08-11 14:13:30,-1.8183,79.7404,762500,-812500,100,8,1,0.656,yes,no,yes,yes,2,23.5,47,1,opaque,no,,,no,minki,ellen,daniel,ashfaq,,,yes,light,,no,
-124,greenland_sea,2016-08-11,aqua,2016-08-11 9:40:42,-1.8183,79.7404,762500,-812500,100,8,1,0.656,no,no,no,yes,0,0,0,0.8,opaque,no,,,no,minki,ellen,,ashfaq,,,,,,no,
-125,greenland_sea,2013-05-21,terra,2013-05-21 13:36:29,-1.4879,77.4784,937500,-987500,100,5,0.48,0.449,yes,no,yes,yes,3,466.3,1399,1,opaque,no,,,no,minki,ellen,daniel,ashfaq,,,yes,light,,yes,
-125,greenland_sea,2013-05-21,aqua,2013-05-21 10:42:25,-1.4879,77.4784,937500,-987500,100,5,0.48,0.449,no,no,no,no,0,0,0,0.7,opaque,no,,,no,minki,ellen,,ashfaq,,,,,,yes,
-126,greenland_sea,2009-03-14,aqua,2009-03-14 10:52:27,12.0426,77.5330,1137500,-737500,100,3,0.417,0.397,no,yes,no,yes,0,0,0,0.7,scattered,no,,,yes,minki,ellen,,ashfaq,,,,,,no,
-126,greenland_sea,2009-03-14,terra,2009-03-14 12:05:04,12.0426,77.5330,1137500,-737500,100,3,0.417,0.397,no,yes,no,yes,0,0,0,0.7,scattered,no,,,no,minki,ellen,,ashfaq,,,,,,no,
-127,hudson_bay,2019-03-27,aqua,2019-03-27 19:40:20,-94.3276,60.3754,-2487500,-2137500,100,3,1,0.871,yes,yes,no,yes,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,mk: artifacts here
-127,hudson_bay,2019-03-27,terra,2019-03-27 17:49:19,-94.3276,60.3754,-2487500,-2137500,100,3,1,0.871,yes,yes,no,yes,0,0,0,1,thin,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-128,hudson_bay,2019-04-15,aqua,2019-04-15 18:32:13,-91.9847,57.8530,-2612500,-2437500,100,4,1,0.932,yes,yes,yes,yes,66,116.4,7681,0,none,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,
-128,hudson_bay,2019-04-15,terra,2019-04-15 18:20:19,-91.9847,57.8530,-2612500,-2437500,100,4,1,0.932,yes,yes,yes,yes,27,195.9,5288,0,none,yes,,,yes,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,mk: images are blurred
-129,hudson_bay,2010-03-24,terra,2010-03-24 17:13:07,-91.9653,57.5512,-2637500,-2462500,100,3,1,0.946,yes,yes,yes,yes,12,387.8,4654,1,thin,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,heavy,,yes,
-129,hudson_bay,2010-03-24,aqua,2010-03-24 19:04:19,-91.9653,57.5512,-2637500,-2462500,100,3,1,0.946,yes,yes,yes,yes,3,395.7,1187,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-130,hudson_bay,2007-04-28,aqua,2007-04-28 18:44:16,-91.7270,58.3115,-2562500,-2412500,100,4,1,0.820,yes,no,yes,no,29,665.9,19312,1,thin,no,,,no,emma,daniel,daniel,ashfaq,,,yes,heavy,,no,changed clouds to thin
-130,hudson_bay,2007-04-28,terra,2007-04-28 16:54:29,-91.7270,58.3115,-2562500,-2412500,100,4,1,0.820,yes,no,yes,no,10,1604.5,16045,1,thin,no,,,yes,emma,daniel,daniel,ashfaq,,,yes,heavy,,no,changed clouds to thin
-131,hudson_bay,2017-03-29,terra,2017-03-29 16:59:08,-89.6548,63.3804,-2062500,-2087500,100,3,1,0.937,yes,yes,no,yes,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-131,hudson_bay,2017-03-29,aqua,2017-03-29 18:52:00,-89.6548,63.3804,-2062500,-2087500,100,3,1,0.937,yes,yes,no,no,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-132,hudson_bay,2021-06-04,terra,2021-06-04 17:46:03,-89.3452,61.9893,-2162500,-2212500,100,6,1,0.670,yes,no,yes,yes,21,213.2,4477,0.8,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,no,
-132,hudson_bay,2021-06-04,aqua,2021-06-04 18:02:00,-89.3452,61.9893,-2162500,-2212500,100,6,1,0.670,yes,no,yes,yes,12,242.3,2908,0.8,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,no,"aa: (360, 280)"
-133,hudson_bay,2013-06-10,aqua,2013-06-10 18:27:12,-88.6600,62.6006,-2087500,-2187500,100,6,1,0.861,yes,no,yes,yes,81,362.4,29354,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,light,,yes,
-133,hudson_bay,2013-06-10,terra,2013-06-10 18:12:51,-88.6600,62.6006,-2087500,-2187500,100,6,1,0.861,yes,no,yes,yes,55,453.5,24945,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,yes,
-134,hudson_bay,2015-08-10,aqua,2015-08-10 18:33:51,-85.7493,66.1195,-1712500,-1987500,100,8,1,0.732,yes,no,no,yes,0,0,0,0,none,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,possible tiny floes; mk: mostly cloudy-different date(20100812)
-134,hudson_bay,2015-08-10,terra,2015-08-10 18:18:52,-85.7493,66.1195,-1712500,-1987500,100,8,1,0.732,yes,no,no,yes,0,0,0,0,none,yes,,,yes,daniel,minki,,ashfaq,daniel,,,,,no,possible tiny floes; mk: mostly cloudy-different date(20100812)
-135,hudson_bay,2017-07-06,terra,2017-07-06 17:31:03,-91.7806,59.2218,-2487500,-2337500,100,7,0.64,0.430,yes,no,yes,yes,11,68.7,756,0.2,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,aa: possible tiny floes
-135,hudson_bay,2017-07-06,aqua,2017-07-06 19:20:49,-91.7806,59.2218,-2487500,-2337500,100,7,0.64,0.430,yes,no,yes,yes,7,81.9,573,0.2,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,aa: possible tiny floes
-136,hudson_bay,2012-08-14,terra,2012-08-14 17:47:01,-84.3641,65.4428,-1712500,-2087500,100,8,1,0.806,yes,no,yes,yes,1,57,57,0.1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,
-136,hudson_bay,2012-08-14,aqua,2012-08-14 18:02:39,-84.3641,65.4428,-1712500,-2087500,100,8,1,0.806,yes,no,yes,yes,1,48,48,0.1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,none,,no,
-137,hudson_bay,2016-07-29,aqua,2016-07-29 18:18:15,-83.9220,55.5840,-2412500,-2987500,100,7,0.682,0.589,yes,no,no,yes,0,0,0,1,opaque,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,
-137,hudson_bay,2016-07-29,terra,2016-07-29 16:31:12,-83.9220,55.5840,-2412500,-2987500,100,7,0.682,0.589,yes,no,no,yes,0,0,0,0.8,opaque,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,
-138,hudson_bay,2020-05-09,aqua,2020-05-09 17:56:08,-83.9204,62.7690,-1887500,-2337500,100,5,1,0.674,yes,yes,yes,yes,156,103.8,16188,0.1,scattered,yes,,,no,emma,daniel,daniel,ashfaq,daniel,,yes,none,,no,
-138,hudson_bay,2020-05-09,terra,2020-05-09 17:41:51,-83.9204,62.7690,-1887500,-2337500,100,5,1,0.674,yes,yes,yes,yes,133,114.2,15191,0.1,scattered,yes,,,no,emma,daniel,daniel,ashfaq,daniel,,yes,none,,no,
-139,hudson_bay,2018-05-14,aqua,2018-05-14 18:33:24,-83.0888,63.3487,-1812500,-2312500,100,5,1,0.917,yes,yes,no,no,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-139,hudson_bay,2018-05-14,terra,2018-05-14 16:41:45,-83.0888,63.3487,-1812500,-2312500,100,5,1,0.917,yes,yes,no,no,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-140,hudson_bay,2010-05-24,terra,2010-05-24 16:41:41,-82.3276,58.9710,-2087500,-2737500,100,5,0.96,0.762,yes,no,yes,yes,37,491.4,18180,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,aa: possible tiny floes
-140,hudson_bay,2010-05-24,aqua,2010-05-24 18:33:17,-82.3276,58.9710,-2087500,-2737500,100,5,0.96,0.762,yes,no,yes,yes,27,463.3,12509,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,aa: possible tiny floes
-141,hudson_bay,2021-05-18,terra,2021-05-18 17:03:11,-81.3546,62.3046,-1812500,-2462500,100,5,1,0.890,yes,yes,yes,yes,2,139.5,279,0.9,opaque,no,,,no,emma,daniel,daniel,ashfaq,,,yes,moderate,,no,
-141,hudson_bay,2021-05-18,aqua,2021-05-18 17:18:59,-81.3546,62.3046,-1812500,-2462500,100,5,1,0.890,yes,yes,yes,yes,2,113.5,227,0.9,opaque,no,,,no,emma,daniel,daniel,ashfaq,,,yes,moderate,,no,
-142,hudson_bay,2017-07-16,terra,2017-07-16 16:28:08,-81.3087,64.4946,-1662500,-2262500,100,7,0.562,0.408,yes,no,yes,yes,8,102.4,819,0.7,scattered,yes,,,no,emma,daniel,daniel,ashfaq,daniel,,yes,moderate,,no,
-142,hudson_bay,2017-07-16,aqua,2017-07-16 18:20:33,-81.3087,64.4946,-1662500,-2262500,100,7,0.562,0.408,yes,no,yes,yes,3,89.3,268,0.9,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,
-143,hudson_bay,2015-07-20,aqua,2015-07-20 18:33:00,-79.9135,56.4758,-2137500,-3062500,100,7,0.542,0.671,no,no,no,yes,0,0,0,0.9,opaque,no,,,no,emma,daniel,,ashfaq,,,,,,no,
-143,hudson_bay,2015-07-20,terra,2015-07-20 16:25:00,-79.9135,56.4758,-2137500,-3062500,100,7,0.542,0.671,no,no,no,yes,0,0,0,1,opaque,no,,,no,emma,daniel,,ashfaq,,,,,,no,
-144,hudson_bay,2009-06-05,aqua,2009-06-05 17:53:34,-78.7510,60.5259,-1812500,-2712500,100,6,1,0.795,yes,yes,yes,yes,35,331.8,11614,0.8,thin,no,,,no,emma,daniel,emma,daniel,,,yes,heavy,,no,changed clouds to thin
-144,hudson_bay,2009-06-05,terra,2009-06-05 15:58:52,-78.7510,60.5259,-1812500,-2712500,100,6,1,0.795,yes,yes,yes,yes,12,429.4,5153,0.9,opaque,no,,,yes,emma,daniel,emma,daniel,,,yes,heavy,,no,changed clouds to opaque
-145,hudson_bay,2009-06-15,terra,2009-06-15 16:36:07,-78.4078,58.3161,-1937500,-2937500,100,6,1,0.768,yes,no,no,no,0,0,0,0.9,scattered,no,,,yes,emma,daniel,,ashfaq,,,,,,no,"changed visible_floes to ""no"""
-145,hudson_bay,2009-06-15,aqua,2009-06-15 18:29:34,-78.4078,58.3161,-1937500,-2937500,100,6,1,0.768,yes,no,no,no,0,0,0,0.9,scattered,no,,,no,emma,daniel,,ashfaq,,,,,,no,"changed visible_floes to ""no"""
-146,hudson_bay,2021-04-13,aqua,2021-04-13 18:25:33,-78.3926,59.8663,-1837500,-2787500,100,4,1,0.886,yes,yes,yes,yes,42,450.3,18911,0.8,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,no,
-146,hudson_bay,2021-04-13,terra,2021-04-13 16:33:37,-78.3926,59.8663,-1837500,-2787500,100,4,1,0.886,yes,yes,yes,yes,8,196.5,1572,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-147,hudson_bay,2006-04-12,aqua,2006-04-12 17:33:11,-78.1113,56.1285,-2062500,-3162500,100,4,1,0.955,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-147,hudson_bay,2006-04-12,terra,2006-04-12 15:46:30,-78.1113,56.1285,-2062500,-3162500,100,4,1,0.955,no,no,no,no,0,0,0,1,opaque,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-148,laptev_sea,2011-03-24,aqua,2011-03-24 3:48:30,104.2260,78.0885,662500,1112500,100,3,1,0.815,yes,yes,yes,yes,18,353,6354,0.6,thin,no,,,no,ellen,ethan,daniel,ashfaq,,,yes,heavy,,no,
-148,laptev_sea,2011-03-24,terra,2011-03-24 6:41:52,104.2260,78.0885,662500,1112500,100,3,1,0.815,yes,yes,yes,yes,10,477.5,4775,0.6,thin,no,,,no,ellen,ethan,daniel,ashfaq,,,yes,heavy,,no,
-149,laptev_sea,2016-04-02,aqua,2016-04-02 2:35:20,105.4786,79.0259,587500,1037500,100,4,1,0.925,no,no,no,no,0,0,0,1,opaque,no,,,yes,ellen,ethan,,ashfaq,,,,,,no,
-149,laptev_sea,2016-04-02,terra,2016-04-02 7:06:28,105.4786,79.0259,587500,1037500,100,4,1,0.925,yes,no,no,no,0,0,0,1,opaque,no,,,no,ellen,ethan,,ashfaq,,,,,,no,
-150,laptev_sea,2008-03-30,aqua,2008-03-30 3:04:32,107.7158,77.7110,612500,1187500,100,3,1,0.914,yes,yes,yes,yes,8,95.1,761,0.4,thin,no,,,no,ellen,ethan,ethan,daniel,,,yes,light,,no,dw: increased cloud fraction
-150,laptev_sea,2008-03-30,terra,2008-03-30 5:59:00,107.7158,77.7110,612500,1187500,100,3,1,0.914,yes,yes,yes,yes,4,57.8,231,0.9,thin,no,,,no,ellen,ethan,ethan,daniel,,,yes,moderate,,no,dw: increased cloud fraction
-151,laptev_sea,2014-03-01,aqua,2014-03-01 2:53:16,108.6874,78.3246,562500,1137500,100,3,1,0.920,yes,no,no,no,0,0,0,1,opaque,no,,,yes,ellen,ethan,,ashfaq,,,,,,no,
-151,laptev_sea,2014-03-01,terra,2014-03-01 5:47:01,108.6874,78.3246,562500,1137500,100,3,1,0.920,yes,no,no,no,0,0,0,1,opaque,no,,,yes,ellen,ethan,,ashfaq,,,,,,no,
-152,laptev_sea,2008-06-01,aqua,2008-06-01 3:59:32,115.9588,76.2695,487500,1412500,100,6,1,0.843,yes,yes,yes,yes,37,209.5,7750,0.1,scattered,yes,,,no,ellen,ethan,daniel,ashfaq,daniel,,yes,light,,no,"aa: (140, 230)?"
-152,laptev_sea,2008-06-01,terra,2008-06-01 5:16:45,115.9588,76.2695,487500,1412500,100,6,1,0.843,yes,yes,yes,yes,32,157.6,5043,0.2,scattered,yes,,,no,ellen,ethan,daniel,ashfaq,daniel,,yes,moderate,,no,
-153,laptev_sea,2019-08-16,terra,2019-08-16 6:22:54,119.6384,79.1417,312500,1137500,100,8,0.8,0.498,yes,no,no,yes,0,0,0,1,opaque,no,,,no,ellen,ethan,,ashfaq,,,,,,no,
-153,laptev_sea,2019-08-16,aqua,2019-08-16 1:50:55,119.6384,79.1417,312500,1137500,100,8,0.8,0.498,yes,no,no,no,0,0,0,0.8,thin,no,,,no,ellen,ethan,,ashfaq,,,,,,no,
-154,laptev_sea,2007-07-25,aqua,2007-07-25 1:32:06,126.0274,78.9352,187500,1187500,100,7,0.64,0.714,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-154,laptev_sea,2007-07-25,terra,2007-07-25 6:04:38,126.0274,78.9352,187500,1187500,100,7,0.64,0.714,no,no,no,no,0,0,0,1,opaque,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-155,laptev_sea,2006-09-07,aqua,2006-09-07 2:27:14,126.3844,78.4833,187500,1237500,100,9,0.92,0.647,yes,no,yes,yes,118,102.5,12099,0.1,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,aa: possible floes on left-center
-155,laptev_sea,2006-09-07,terra,2006-09-07 5:21:15,126.3844,78.4833,187500,1237500,100,9,0.92,0.647,yes,no,yes,yes,13,122.7,1595,0.6,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,no,
-156,laptev_sea,2007-04-05,terra,2007-04-05 3:32:37,126.9888,74.3626,237500,1687500,100,4,1,0.898,yes,yes,yes,yes,10,634.1,6341,0.9,scattered,no,,,yes,ellen,ethan,daniel,ashfaq,,,yes,light,,no,
-156,laptev_sea,2007-04-05,aqua,2007-04-05 2:14:39,126.9888,74.3626,237500,1687500,100,4,1,0.898,yes,yes,yes,yes,8,590.1,4721,0.8,scattered,no,,,yes,ellen,ethan,daniel,ashfaq,,,yes,light,,no,
-157,laptev_sea,2014-04-03,aqua,2014-04-03 3:34:44,127.8228,74.3925,212500,1687500,100,4,1,0.875,yes,no,yes,yes,7,1037.9,7265,1,scattered,no,,,no,ellen,ethan,daniel,ashfaq,,,yes,light,,no,
-157,laptev_sea,2014-04-03,terra,2014-04-03 4:52:05,127.8228,74.3925,212500,1687500,100,4,1,0.875,yes,no,yes,yes,10,709.3,7093,1,scattered,no,,,yes,ellen,ethan,daniel,ashfaq,,,yes,light,,no,
-158,laptev_sea,2008-07-20,terra,2008-07-20 4:21:16,129.0626,75.5720,162500,1562500,100,7,1,0.661,yes,no,yes,yes,12,789.1,9469,0.9,thin,no,,,no,ellen,ethan,daniel,ashfaq,,,yes,heavy,,no,
-158,laptev_sea,2008-07-20,aqua,2008-07-20 3:04:13,129.0626,75.5720,162500,1562500,100,7,1,0.661,yes,no,yes,yes,13,610.8,7940,0.9,thin,no,,,no,ellen,ethan,daniel,ashfaq,,,yes,heavy,,no,aa: one of the most difficult False Color Image
-159,laptev_sea,2022-09-21,aqua,2022-09-21 1:41:02,129.3518,79.4767,112500,1137500,100,9,0.68,0.646,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-159,laptev_sea,2022-09-21,terra,2022-09-21 4:54:39,129.3518,79.4767,112500,1137500,100,9,0.68,0.646,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-160,laptev_sea,2017-05-28,aqua,2017-05-28 2:50:59,130.2002,74.9148,137500,1637500,100,5,1,0.640,yes,yes,yes,yes,19,633,12027,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-160,laptev_sea,2017-05-28,terra,2017-05-28 4:08:56,130.2002,74.9148,137500,1637500,100,5,1,0.640,yes,yes,yes,yes,16,683.8,10940,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,
-161,laptev_sea,2010-05-19,terra,2010-05-19 4:45:18,130.8151,75.8386,112500,1537500,100,5,1,0.577,yes,yes,yes,yes,12,1476.3,17716,0.9,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,
-161,laptev_sea,2010-05-19,aqua,2010-05-19 1:51:42,130.8151,75.8386,112500,1537500,100,5,1,0.577,yes,yes,yes,yes,8,1995.6,15965,0.8,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,heavy,,no,
-162,laptev_sea,2010-06-22,aqua,2010-06-22 3:16:44,131.1287,74.7057,112500,1662500,100,6,0.8,0.600,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-162,laptev_sea,2010-06-22,terra,2010-06-22 4:33:19,131.1287,74.7057,112500,1662500,100,6,0.8,0.600,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-163,laptev_sea,2012-07-04,aqua,2012-07-04 3:21:36,132.0750,74.2664,87500,1712500,100,7,0.68,0.515,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-163,laptev_sea,2012-07-04,terra,2012-07-04 3:01:23,132.0750,74.2664,87500,1712500,100,7,0.68,0.515,no,no,no,no,0,0,0,1,opaque,no,,,yes,daniel,minki,,ashfaq,,,,,,no,
-164,laptev_sea,2006-08-06,terra,2006-08-06 3:43:15,134.4543,77.9265,12500,1312500,100,8,0.88,0.455,yes,no,yes,yes,26,106.7,2774,0.4,thin,no,,,yes,ellen,ethan,daniel,ashfaq,,,yes,none,,no,
-164,laptev_sea,2006-08-06,aqua,2006-08-06 2:26:29,134.4543,77.9265,12500,1312500,100,8,0.88,0.455,yes,no,yes,yes,15,110.9,1663,0.4,thin,no,,,yes,ellen,ethan,daniel,ashfaq,,,yes,none,,no,
-165,laptev_sea,2016-06-07,aqua,2016-06-07 2:20:29,136.4203,76.0992,-37500,1512500,100,6,0.952,0.389,yes,yes,no,yes,0,0,0,0.8,thin,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,
-165,laptev_sea,2016-06-07,terra,2016-06-07 3:38:38,136.4203,76.0992,-37500,1512500,100,6,0.952,0.389,yes,yes,no,yes,0,0,0,0.8,thin,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,
-166,laptev_sea,2016-09-04,terra,2016-09-04 5:09:13,136.9306,79.7507,-37500,1112500,100,9,1,0.679,yes,no,yes,yes,262,107.1,28049,0,none,yes,,,no,ellen,ethan,daniel,ashfaq,daniel,,yes,none,,no,
-166,laptev_sea,2016-09-04,aqua,2016-09-04 0:36:39,136.9306,79.7507,-37500,1112500,100,9,1,0.679,yes,no,yes,yes,219,118.2,25878,0,thin,yes,,,no,ellen,ethan,daniel,ashfaq,daniel,,yes,none,,no,aa: possible tiny floes but I think this one is beautifully done
-167,laptev_sea,2007-05-04,aqua,2007-05-04 1:44:00,137.4896,76.7742,-62500,1437500,100,5,1,0.804,no,no,no,no,0,0,0,1,opaque,no,,,no,ellen,ethan,,ashfaq,,,,,,no,
-167,laptev_sea,2007-05-04,terra,2007-05-04 4:38:43,137.4896,76.7742,-62500,1437500,100,5,1,0.804,no,no,no,no,0,0,0,1,opaque,no,,,yes,ellen,ethan,,ashfaq,,,,,,no,
-168,laptev_sea,2021-08-07,aqua,2021-08-07 0:00:11,140.9061,79.9323,-112500,1087500,100,8,0.56,0.534,yes,no,yes,yes,28,179,5012,0.5,thin,no,,,yes,ellen,ethan,daniel,ashfaq,,,yes,light,,yes,floes are too small to include. dw: they seem large enough to me
-168,laptev_sea,2021-08-07,terra,2021-08-07 4:28:29,140.9061,79.9323,-112500,1087500,100,8,0.56,0.534,yes,no,yes,yes,20,220.4,4409,0.6,thin,no,,,no,ellen,ethan,daniel,ashfaq,,,yes,light,,yes,floes are too small to include: dw: they seem large enough to me
-169,sea_of_okhostk,2009-06-08,aqua,2009-06-08 3:33:05,137.4091,55.3648,-162500,3862500,100,6,0.818,0.802,yes,yes,no,yes,0,0,0,0.1,thin,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,"ice near land, not necessarily actually landfast - could be brash ice, pancakes, etc. Floes are too small to accurately distinguish."
-169,sea_of_okhostk,2009-06-08,terra,2009-06-08 1:41:09,137.4091,55.3648,-162500,3862500,100,6,0.818,0.802,yes,yes,no,yes,0,0,0,0.1,thin,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,yes,"ice near land, not necessarily actually landfast - could be brash ice, pancakes, etc.  Floes are too small to accurately distinguish."
-170,sea_of_okhostk,2014-06-05,aqua,2014-06-05 4:23:58,137.6754,54.0947,-187500,4012500,100,6,0.842,0.777,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-170,sea_of_okhostk,2014-06-05,terra,2014-06-05 2:36:28,137.6754,54.0947,-187500,4012500,100,6,0.842,0.777,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-171,sea_of_okhostk,2009-06-18,aqua,2009-06-18 4:09:23,138.4300,54.4914,-237500,3962500,100,6,0.905,0.704,yes,no,yes,yes,5,43,215,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,light,,yes,"scene covered in haze - could be smoke or cloud; aa: yes, could not detect if it requires manual water sample labeling"
-171,sea_of_okhostk,2009-06-18,terra,2009-06-18 2:17:55,138.4300,54.4914,-237500,3962500,100,6,0.905,0.704,yes,no,yes,yes,4,36.8,147,1,thin,no,,,no,daniel,minki,daniel,ashfaq,,,yes,light,,yes,scene covered in haze - could be smoke or cloud
-172,sea_of_okhostk,2017-04-28,aqua,2017-04-28 4:11:46,138.9909,56.1622,-262500,3762500,100,4,1,0.707,no,no,no,no,0,0,0,1,opaque,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-172,sea_of_okhostk,2017-04-28,terra,2017-04-28 2:23:07,138.9909,56.1622,-262500,3762500,100,4,1,0.707,no,no,no,no,0,0,0,1,opaque,no,,,no,emma,ellen,,ashfaq,,,,,,no,changed frac from 0.9 to 1
-173,sea_of_okhostk,2013-06-14,aqua,2013-06-14 3:10:26,139.8991,54.6400,-337500,3937500,100,6,0.96,0.814,no,no,no,no,0,0,0,0.9,opaque,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-173,sea_of_okhostk,2013-06-14,terra,2013-06-14 1:22:27,139.8991,54.6400,-337500,3937500,100,6,0.96,0.814,no,no,no,no,0,0,0,0.9,opaque,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-174,sea_of_okhostk,2022-05-24,aqua,2022-05-24 2:49:38,140.5505,54.1835,-387500,3987500,100,5,0.762,0.522,no,no,no,no,0,0,0,1,opaque,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-174,sea_of_okhostk,2022-05-24,terra,2022-05-24 0:59:34,140.5505,54.1835,-387500,3987500,100,5,0.762,0.522,no,no,no,no,0,0,0,1,opaque,no,,,yes,emma,ellen,,ashfaq,,,,,,no,
-175,sea_of_okhostk,2010-06-04,aqua,2010-06-04 3:24:02,139.6859,55.7081,-312500,3812500,100,6,0.8,0.536,yes,no,yes,yes,2,52,104,0.6,scattered,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,moderate,,no,aa: water sample was colllected under the cloud cover
-175,sea_of_okhostk,2010-06-04,terra,2010-06-04 1:34:16,139.6859,55.7081,-312500,3812500,100,6,0.8,0.536,yes,no,no,no,0,0,0,0.9,opaque,no,,,no,daniel,minki,daniel,ashfaq,,,yes,,,yes,dw: no clear floe shapes
-176,sea_of_okhostk,2019-04-27,aqua,2019-04-27 2:28:24,143.8239,58.4442,-537500,3462500,100,4,0.64,0.459,yes,no,no,yes,0,0,0,0.2,thin,yes,,,no,emma,ellen,,ashfaq,daniel,,,,,yes,changed from 0 to 0.2 thin
-176,sea_of_okhostk,2019-04-27,terra,2019-04-27 2:16:24,143.8239,58.4442,-537500,3462500,100,4,0.64,0.459,yes,no,no,yes,0,0,0,0.1,thin,yes,,,no,emma,ellen,,ashfaq,daniel,,,,,yes,changed from 0 to 0.2 thin
-177,sea_of_okhostk,2016-03-31,aqua,2016-03-31 2:40:22,144.6166,55.7855,-637500,3762500,100,3,1,0.725,no,no,no,no,0,0,0,1,opaque,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-177,sea_of_okhostk,2016-03-31,terra,2016-03-31 2:28:55,144.6166,55.7855,-637500,3762500,100,3,1,0.725,no,no,no,no,0,0,0,1,opaque,no,,,yes,emma,ellen,,ashfaq,,,,,,no,
-178,sea_of_okhostk,2007-03-15,aqua,2007-03-15 3:28:32,145.0290,54.6746,-687500,3887500,100,3,1,0.822,yes,no,no,yes,0,0,0,0.8,scattered,no,,,no,daniel,minki,,ashfaq,,,,,,no,Complex ice shapes -- hard to tell stage of growth or distinguish any individual ice floes
-178,sea_of_okhostk,2007-03-15,terra,2007-03-15 1:40:43,145.0290,54.6746,-687500,3887500,100,3,1,0.822,yes,no,no,yes,0,0,0,0.5,scattered,no,,,no,daniel,minki,,ashfaq,,,,,,yes,Complex ice shapes -- hard to tell stage of growth or distinguish any individual ice floes
-179,sea_of_okhostk,2010-04-17,aqua,2010-04-17 3:23:32,145.5432,53.9801,-737500,3962500,100,4,1,0.507,yes,no,no,yes,0,0,0,0.3,thin,yes,,,no,emma,ellen,,ashfaq,daniel,,,,,no,aa: the false color image is a piece of art
-179,sea_of_okhostk,2010-04-17,terra,2010-04-17 1:34:25,145.5432,53.9801,-737500,3962500,100,4,1,0.507,yes,no,no,yes,0,0,0,0.2,thin,yes,,,no,emma,ellen,,ashfaq,daniel,,,,,no,
-180,sea_of_okhostk,2010-03-08,aqua,2010-03-08 2:35:16,147.5093,54.3871,-862500,3887500,100,3,0.92,0.563,yes,no,no,yes,0,0,0,0.7,scattered,yes,,,no,emma,ellen,,ashfaq,daniel,,,,,no,
-180,sea_of_okhostk,2010-03-08,terra,2010-03-08 0:45:21,147.5093,54.3871,-862500,3887500,100,3,0.92,0.563,yes,no,no,yes,0,0,0,0.8,scattered,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-181,sea_of_okhostk,2014-03-12,aqua,2014-03-12 2:26:59,147.9946,52.8215,-937500,4062500,100,3,1,0.696,yes,no,no,yes,0,0,0,0.1,thin,no,,,no,emma,ellen,,ashfaq,,,,,,no,aa: clear water but under heavy cloud
-181,sea_of_okhostk,2014-03-12,terra,2014-03-12 0:39:26,147.9946,52.8215,-937500,4062500,100,3,1,0.696,yes,no,no,yes,0,0,0,0.2,thin,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-182,sea_of_okhostk,2014-03-08,terra,2014-03-08 1:04:09,148.5819,52.5235,-987500,4087500,100,3,0.88,0.441,yes,no,no,yes,0,0,0,0.8,thin,yes,,,no,daniel,minki,,ashfaq,daniel,,,,,no,aa: possible floe at the center?
-182,sea_of_okhostk,2014-03-08,aqua,2014-03-08 2:51:08,148.5819,52.5235,-987500,4087500,100,3,0.88,0.441,yes,no,no,yes,0,0,0,0.9,scattered,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-183,sea_of_okhostk,2021-04-05,aqua,2021-04-05 2:45:26,148.8991,55.9328,-912500,3687500,100,4,1,0.636,yes,no,no,yes,0,0,0,0.2,thin,yes,,,no,emma,ellen,,ashfaq,daniel,,,,,no,
-183,sea_of_okhostk,2021-04-05,terra,2021-04-05 0:55:36,148.8991,55.9328,-912500,3687500,100,4,1,0.636,yes,no,no,yes,0,0,0,0.9,thin,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-184,sea_of_okhostk,2009-05-24,aqua,2009-05-24 2:38:19,153.4349,58.3237,-1112500,3337500,100,5,0.44,0.402,yes,no,no,yes,0,0,0,1,thin,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-184,sea_of_okhostk,2009-05-24,terra,2009-05-24 0:44:49,153.4349,58.3237,-1112500,3337500,100,5,0.44,0.402,yes,no,no,yes,0,0,0,1,thin,no,,,no,emma,ellen,,ashfaq,,,,,,no,
-185,sea_of_okhostk,2011-05-04,aqua,2011-05-04 1:57:16,154.4742,58.5899,-1162500,3287500,100,5,0.625,0.383,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-185,sea_of_okhostk,2011-05-04,terra,2011-05-04 1:44:50,154.4742,58.5899,-1162500,3287500,100,5,0.625,0.383,no,no,no,no,0,0,0,1,opaque,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-186,sea_of_okhostk,2017-05-23,aqua,2017-05-23 2:27:49,155.1829,59.6011,-1162500,3162500,100,5,0.316,0.575,yes,yes,yes,yes,2,173,346,0.4,thin,yes,,,no,emma,ellen,daniel,ashfaq,daniel,,yes,light,,no,
-186,sea_of_okhostk,2017-05-23,terra,2017-05-23 0:37:35,155.1829,59.6011,-1162500,3162500,100,5,0.316,0.575,yes,yes,no,yes,0,0,0,0.6,thin,yes,,,no,emma,ellen,daniel,ashfaq,daniel,,yes,light,,yes,
-187,sea_of_okhostk,2013-04-29,aqua,2013-04-29 2:59:33,155.7310,59.7278,-1187500,3137500,100,4,0.609,0.612,yes,yes,no,yes,0,0,0,1,thin,no,,,yes,daniel,minki,,ashfaq,,,,,,no,Artifacts detected; changed to yes
-187,sea_of_okhostk,2013-04-29,terra,2013-04-29 1:08:21,155.7310,59.7278,-1187500,3137500,100,4,0.609,0.612,yes,yes,no,yes,0,0,0,1,thin,no,,,no,daniel,minki,,ashfaq,,,,,,no,
-188,sea_of_okhostk,2015-03-12,aqua,2015-03-12 1:57:28,156.8384,57.6608,-1337500,3337500,100,3,1,0.660,yes,no,yes,no,3,433.7,1301,1,opaque,no,,,no,daniel,minki,daniel,ashfaq,,,yes,heavy,,no,floe outlines unclear -- checked against falsecolor image and previous day image on worldview
-188,sea_of_okhostk,2015-03-12,terra,2015-03-12 1:45:15,156.8384,57.6608,-1337500,3337500,100,3,1,0.660,yes,no,yes,yes,4,77.2,309,1,opaque,no,,,yes,daniel,minki,daniel,ashfaq,,,yes,moderate,,no,
-189,sea_of_okhostk,2012-04-26,aqua,2012-04-26 1:21:20,163.0858,61.4172,-1487500,2787500,100,4,1,0.778,yes,yes,yes,yes,7,81.1,568,0.7,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,yes,
-189,sea_of_okhostk,2012-04-26,terra,2012-04-26 1:07:08,163.0858,61.4172,-1487500,2787500,100,4,1,0.778,yes,yes,yes,yes,5,72.6,363,0.8,thin,yes,,,no,daniel,minki,daniel,ashfaq,daniel,,yes,light,,yes,
+case_number,region,start_date,satellite,pass_time,center_lon,center_lat,center_x,center_y,image_size_km,month,sea_ice_fraction,mean_sea_ice_concentration,visible_sea_ice,visible_landfast_ice,visible_floes,visible_water,cloud_fraction_manual,cloud_category_manual,floe_obscuration,landfast_obscuration,modis_cloud_error,artifacts,image_analyst,image_review,label_analyst,label_review,notes
+1,baffin_bay,2022-09-28,aqua,2022-09-28  16:33,-80.8584,75.6919,-912500,-1262500,100,9,0.44,0.545,yes,no,no,yes,0.9,scattered,,,,no,daniel,,none,none,
+1,baffin_bay,2022-09-28,terra,2022-09-28  18:12,-80.8584,75.6919,-912500,-1262500,100,9,0.44,0.545,no,no,no,yes,0.9,scattered,,,,no,daniel,,none,none,
+2,baffin_bay,2015-03-12,aqua,2015-03-12  16:52,-81.9643,76.0579,-912500,-1212500,100,3,1,0.858,yes,yes,yes,yes,0.2,scattered,,,no,no,ethan,daniel,none,none,
+2,baffin_bay,2015-03-12,terra,2015-03-12  18:09,-81.9643,76.0579,-912500,-1212500,100,3,1,0.858,yes,yes,yes,yes,0.2,thin,,,no,no,daniel,emma,none,none,
+3,baffin_bay,2012-04-19,aqua,2012-04-19  16:09,-79.5793,75.6372,-887500,-1287500,100,4,1,0.873,yes,yes,no,yes,0.8,thin,,heavy,no,no,ethan,daniel,none,none,
+3,baffin_bay,2012-04-19,terra,2012-04-19  17:26,-79.5793,75.6372,-887500,-1287500,100,4,1,0.873,yes,yes,no,yes,0.8,thin,,heavy,no,yes,daniel,emma,none,none,
+4,baffin_bay,2019-09-25,aqua,2019-09-25  15:51,-76.8094,79.3029,-612500,-987500,100,9,1,0.822,yes,yes,yes,yes,0.6,scattered,light,,no,yes,ethan,daniel,emma,daniel,
+4,baffin_bay,2019-09-25,terra,2019-09-25  18:44,-76.8094,79.3029,-612500,-987500,100,9,1,0.822,yes,yes,yes,yes,0.8,scattered,moderate,,no,yes,daniel,emma,emma,daniel,"aa: floe at (220, 300) (dmw: maybe, difficult to discern)"
+5,baffin_bay,2013-03-08,aqua,2013-03-08  15:02,-74.8142,78.2037,-637500,-1112500,100,3,1,0.845,yes,yes,yes,yes,0.3,scattered,light,,no,no,ethan,daniel,daniel,ashfaq,
+5,baffin_bay,2013-03-08,terra,2013-03-08  17:56,-74.8142,78.2037,-637500,-1112500,100,3,1,0.845,yes,yes,yes,yes,0.1,scattered,light,,no,no,daniel,emma,daniel,ashfaq,"aa: (150, 320)"
+6,baffin_bay,2022-05-30,aqua,2022-05-30  15:28,-73.3612,75.2608,-762500,-1412500,100,5,1,0.785,yes,no,yes,yes,0.1,opaque,moderate,,no,yes,ethan,daniel,emma,daniel,dw: cleaned edges and added more floes
+6,baffin_bay,2022-05-30,terra,2022-05-30  16:44,-73.3612,75.2608,-762500,-1412500,100,5,1,0.785,yes,no,yes,yes,0.1,thin,moderate,,no,yes,daniel,emma,emma,daniel,dw: cleaned edges and added more floes; aa: most beautiful images might require hardest of the works
+7,baffin_bay,2007-08-25,aqua,2007-08-25  15:38,-72.8973,78.9352,-562500,-1062500,100,8,0.944,0.419,yes,no,yes,yes,0.9,thin,light,,no,no,daniel,minki,daniel,ashfaq,aa: very impressive!
+7,baffin_bay,2007-08-25,terra,2007-08-25  18:32,-72.8973,78.9352,-562500,-1062500,100,8,0.944,0.419,yes,no,yes,yes,0.7,thin,light,,no,no,daniel,minki,daniel,ashfaq,mk: clouds are more sparse compared to another one
+8,baffin_bay,2011-05-06,aqua,2011-05-06  15:01,-72.2842,77.7110,-612500,-1187500,100,5,1,0.885,yes,yes,yes,yes,0.7,scattered,moderate,,no,no,ethan,daniel,ellen,ashfaq,daniel: added a few additional floes
+8,baffin_bay,2011-05-06,terra,2011-05-06  17:56,-72.2842,77.7110,-612500,-1187500,100,5,1,0.885,yes,yes,yes,yes,0.7,opaque,light,,no,no,daniel,emma,ellen,ashfaq,ellen: no floes identified. double check this is intentional! daniel: added a few floes based on my best estimates
+9,baffin_bay,2012-04-22,aqua,2012-04-22  15:02,-72.2553,77.2009,-637500,-1237500,100,4,1,0.687,yes,yes,yes,yes,0.7,scattered,moderate,,no,yes,ethan,daniel,emma,daniel,"aa: (300, 270) (dmw: can't see all sides, so I can't draw a good outline)"
+9,baffin_bay,2012-04-22,terra,2012-04-22  17:56,-72.2553,77.2009,-637500,-1237500,100,4,1,0.687,yes,yes,yes,yes,0.4,thin,moderate,,no,no,daniel,emma,emma,daniel,
+10,baffin_bay,2021-06-02,aqua,2021-06-02  16:38,-72.1811,75.6736,-712500,-1387500,100,6,1,0.758,yes,no,yes,yes,0.9,thin,heavy,,no,no,ethan,daniel,daniel,ashfaq,
+10,baffin_bay,2021-06-02,terra,2021-06-02  17:54,-72.1811,75.6736,-712500,-1387500,100,6,1,0.758,yes,no,yes,yes,1,thin,heavy,,no,yes,daniel,emma,daniel,ashfaq,"aa: (250, 280)"
+11,baffin_bay,2011-07-02,aqua,2011-07-02  16:31,-70.7347,72.3303,-837500,-1737500,100,7,0.8,0.388,yes,no,yes,yes,0,none,none,,yes,no,daniel,minki,daniel,ashfaq,aa: more areas need to be covered by water sample
+11,baffin_bay,2011-07-02,terra,2011-07-02  17:50,-70.7347,72.3303,-837500,-1737500,100,7,0.8,0.388,yes,no,yes,yes,0.1,thin,none,,yes,yes,daniel,minki,daniel,ashfaq,
+12,baffin_bay,2009-04-26,aqua,2009-04-26  10:38,-69.5505,79.7507,-462500,-1012500,100,4,1,0.856,yes,yes,yes,yes,0.2,scattered,none,,yes,yes,ethan,daniel,ellen,ashfaq,"aa: (100, 160)"
+12,baffin_bay,2009-04-26,terra,2009-04-26  18:21,-69.5505,79.7507,-462500,-1012500,100,4,1,0.856,yes,yes,yes,yes,0.1,scattered,none,,yes,no,daniel,emma,ellen,ashfaq,"daniel: added landfast ice labels, aa: (40, 160)"
+13,baffin_bay,2012-05-27,aqua,2012-05-27  15:31,-69.0920,74.5432,-687500,-1537500,100,5,1,0.707,yes,no,yes,yes,0.6,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,"aa: (220, 0)"
+13,baffin_bay,2012-05-27,terra,2012-05-27  16:49,-69.0920,74.5432,-687500,-1537500,100,5,1,0.707,yes,no,yes,yes,0.8,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,"aa: (180, 0)"
+14,baffin_bay,2022-07-06,aqua,2022-07-06  15:39,-69.0755,72.3157,-787500,-1762500,100,7,1,0.681,yes,no,yes,yes,0.1,none,none,,no,yes,daniel,minki,daniel,ashfaq,mk: a tiny fraction of clouds exist; aa: more areas need to be covered by water sample
+14,baffin_bay,2022-07-06,terra,2022-07-06  17:02,-69.0755,72.3157,-787500,-1762500,100,7,1,0.681,yes,no,yes,yes,0.1,none,none,,no,no,daniel,minki,daniel,ashfaq,mk: a tiny fraction of clouds exist; aa: big individual floe at the center? (dmw: center floe boundaries are ambiguous)
+15,baffin_bay,2021-08-04,aqua,2021-08-04  14:19,-68.1986,80.3552,-412500,-962500,100,8,1,0.662,yes,yes,yes,yes,0.7,thin,light,,no,no,ethan,daniel,ethan,daniel,
+15,baffin_bay,2021-08-04,terra,2021-08-04  18:47,-68.1986,80.3552,-412500,-962500,100,8,1,0.662,yes,yes,yes,yes,0.4,scattered,heavy,,no,no,daniel,emma,ethan,daniel,
+16,baffin_bay,2007-06-05,terra,2007-06-05  16:12,-64.7989,74.7568,-562500,-1562500,100,6,1,0.635,yes,no,yes,yes,0.9,thin,moderate,,no,yes,daniel,emma,daniel,ashfaq,aa: some missing floes from its Aqua counterpart. Intentional?
+16,baffin_bay,2007-06-05,aqua,2007-06-05  16:32,-64.7989,74.7568,-562500,-1562500,100,6,1,0.635,yes,no,yes,yes,0.9,thin,moderate,,no,yes,ethan,daniel,daniel,ashfaq,
+17,baffin_bay,2008-08-16,aqua,2008-08-16  11:04,-64.3978,81.3301,-312500,-887500,100,8,1,0.824,yes,no,yes,yes,0.9,scattered,light,,no,yes,daniel,minki,daniel,ashfaq,"mk: I can't see the artifacts here dw: bottom left; aa: (320, 170)"
+17,baffin_bay,2008-08-16,terra,2008-08-16  17:12,-64.3978,81.3301,-312500,-887500,100,8,1,0.824,yes,no,yes,yes,0.9,scattered,light,,yes,yes,daniel,minki,daniel,ashfaq,
+18,baffin_bay,2012-09-15,aqua,2012-09-15  13:11,-63.9046,81.1133,-312500,-912500,100,9,1,0.860,yes,yes,yes,yes,0.1,thin,light,,yes,no,daniel,minki,daniel,ashfaq,
+18,baffin_bay,2012-09-15,terra,2012-09-15  17:42,-63.9046,81.1133,-312500,-912500,100,9,1,0.860,yes,yes,yes,yes,0.5,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+19,baffin_bay,2008-07-04,terra,2008-07-04  15:55,-63.6456,70.3369,-687500,-2037500,100,7,1,0.660,yes,no,yes,yes,1,thin,moderate,,no,no,daniel,emma,daniel,ashfaq,
+19,baffin_bay,2008-07-04,aqua,2008-07-04  16:13,-63.6456,70.3369,-687500,-2037500,100,7,1,0.660,yes,no,yes,yes,1,thin,moderate,,no,no,ethan,daniel,daniel,ashfaq,
+20,baffin_bay,2007-06-03,aqua,2007-06-03  15:06,-57.4881,72.5214,-412500,-1862500,100,6,0.6,0.390,yes,no,no,yes,0.3,thin,,,no,no,daniel,minki,none,ashfaq,"mk: not sure they are floes. dw: changed floes visible to ""no"". Clearly ice, but sub-pixel sizes."
+20,baffin_bay,2007-06-03,terra,2007-06-03  16:24,-57.4881,72.5214,-412500,-1862500,100,6,0.6,0.390,yes,no,no,yes,0.3,thin,,,no,no,daniel,minki,none,ashfaq,"mk: not sure they are floes dw: changed floes visible to ""no"". Clearly ice, but sub-pixel sizes."
+21,baffin_bay,2014-03-29,terra,2014-03-29  16:07,-55.9228,70.0985,-412500,-2137500,100,3,1,0.912,yes,no,yes,yes,0.8,thin,light,,no,no,daniel,emma,emma,daniel,
+21,baffin_bay,2014-03-29,aqua,2014-03-29  16:25,-55.9228,70.0985,-412500,-2137500,100,3,1,0.912,yes,no,yes,yes,0.8,opaque,light,,no,no,ethan,daniel,emma,daniel,
+22,barents_kara_seas,2006-09-09,aqua,2006-09-09  07:13,18.0834,81.6028,812500,-412500,100,9,0.88,0.715,yes,no,yes,yes,0.8,scattered,moderate,,no,no,daniel,minki,daniel,ashfaq,"mk: artifiacts exist in the terra; aa (200, 200)"
+22,barents_kara_seas,2006-09-09,terra,2006-09-09  11:44,18.0834,81.6028,812500,-412500,100,9,0.88,0.715,yes,no,yes,yes,1,scattered,moderate,,yes,yes,daniel,minki,daniel,ashfaq,"mk: artifiacts exist in the terra; aa: (240, 380)"
+23,barents_kara_seas,2019-03-04,aqua,2019-03-04  09:45,26.8698,76.3421,1412500,-462500,100,3,0.88,0.574,yes,no,yes,yes,1,scattered,heavy,,no,no,daniel,minki,daniel,ashfaq,"aa: (350, 380)"
+23,barents_kara_seas,2019-03-04,terra,2019-03-04  11:03,26.8698,76.3421,1412500,-462500,100,3,0.88,0.574,yes,no,yes,yes,1,scattered,heavy,,no,no,daniel,minki,daniel,ashfaq,
+24,barents_kara_seas,2015-04-26,aqua,2015-04-26  08:09,31.1225,79.9219,1062500,-262500,100,4,1,0.913,yes,no,no,yes,0.9,opaque,,,no,no,daniel,ethan,none,ashfaq,
+24,barents_kara_seas,2015-04-26,terra,2015-04-26  12:40,31.1225,79.9219,1062500,-262500,100,4,1,0.913,yes,no,no,yes,0.9,opaque,,,no,yes,daniel,ethan,none,ashfaq,
+25,barents_kara_seas,2009-03-02,aqua,2009-03-02  08:48,33.4952,76.7504,1412500,-287500,100,3,0.84,0.644,yes,no,yes,yes,0.1,scattered,light,,yes,no,daniel,ethan,daniel,ashfaq,
+25,barents_kara_seas,2009-03-02,terra,2009-03-02  11:39,33.4952,76.7504,1412500,-287500,100,3,0.84,0.644,yes,no,yes,yes,0.2,scattered,light,,yes,yes,daniel,ethan,daniel,ashfaq,
+26,barents_kara_seas,2014-06-21,aqua,2014-06-21  07:49,37.6656,78.2887,1262500,-162500,100,6,0.64,0.336,yes,no,no,yes,0.9,thin,,,yes,no,daniel,ethan,none,ashfaq,
+26,barents_kara_seas,2014-06-21,terra,2014-06-21  10:43,37.6656,78.2887,1262500,-162500,100,6,0.64,0.336,yes,no,no,yes,0.9,thin,,,no,no,daniel,ethan,none,ashfaq,
+27,barents_kara_seas,2013-04-22,aqua,2013-04-22  07:55,41.5761,76.5349,1462500,-87500,100,4,0.52,0.551,yes,no,no,yes,0.7,thin,,,yes,no,daniel,ethan,none,ashfaq,
+27,barents_kara_seas,2013-04-22,terra,2013-04-22  10:50,41.5761,76.5349,1462500,-87500,100,4,0.52,0.551,yes,no,no,yes,1,thin,,,no,no,daniel,ethan,none,ashfaq,
+28,barents_kara_seas,2018-08-19,aqua,2018-08-19  04:34,44.0608,82.9687,762500,-12500,100,8,0.52,0.734,no,no,no,no,1,opaque,,,no,yes,daniel,minki,none,ashfaq,
+28,barents_kara_seas,2018-08-19,terra,2018-08-19  10:43,44.0608,82.9687,762500,-12500,100,8,0.52,0.734,no,no,no,no,1,opaque,,,yes,no,daniel,minki,none,ashfaq,
+29,barents_kara_seas,2014-07-08,aqua,2014-07-08  06:54,49.7079,80.1817,1062500,87500,100,7,0.706,0.588,yes,yes,yes,yes,0.2,scattered,light,,no,yes,daniel,ethan,emma,daniel,dmw: added a few more floes
+29,barents_kara_seas,2014-07-08,terra,2014-07-08  09:47,49.7079,80.1817,1062500,87500,100,7,0.706,0.588,yes,yes,yes,yes,0.4,scattered,moderate,,no,no,daniel,ethan,emma,daniel,dmw: added a few more floes
+30,barents_kara_seas,2011-05-10,aqua,2011-05-10  08:00,53.8646,77.3202,1362500,212500,100,5,0.76,0.492,yes,no,no,yes,0.9,opaque,,,no,yes,daniel,ethan,none,ashfaq,
+30,barents_kara_seas,2011-05-10,terra,2011-05-10  09:17,53.8646,77.3202,1362500,212500,100,5,0.76,0.492,yes,no,no,yes,0.8,opaque,,,no,no,daniel,ethan,none,ashfaq,
+31,barents_kara_seas,2015-04-28,aqua,2015-04-28  07:53,54.4092,69.7365,2187500,362500,100,4,0.64,0.538,yes,no,no,yes,0.9,thin,,,no,no,daniel,ethan,none,ashfaq,
+31,barents_kara_seas,2015-04-28,terra,2015-04-28  09:13,54.4092,69.7365,2187500,362500,100,4,0.64,0.538,yes,no,no,yes,0.9,thin,,,no,yes,daniel,ethan,none,ashfaq,"aa: (30, 240)"
+32,barents_kara_seas,2014-05-01,aqua,2014-05-01  07:18,60.8759,76.9777,1362500,387500,100,5,1,0.619,yes,no,yes,yes,0.1,thin,none,,yes,no,daniel,ethan,daniel,ashfaq,"aa: (250, 40)"
+32,barents_kara_seas,2014-05-01,terra,2014-05-01  08:35,60.8759,76.9777,1362500,387500,100,5,1,0.619,yes,no,yes,yes,0.1,thin,light,,yes,no,daniel,ethan,daniel,ashfaq,aa: more floes can be added on top right
+33,barents_kara_seas,2011-06-01,aqua,2011-06-01  07:22,62.2415,72.6104,1812500,562500,100,6,0.96,0.540,yes,no,yes,yes,0.7,thin,moderate,,no,no,daniel,ethan,ellen,daniel,thin and opaque clouds present
+33,barents_kara_seas,2011-06-01,terra,2011-06-01  08:40,62.2415,72.6104,1812500,562500,100,6,0.96,0.540,yes,no,yes,yes,1,thin,light,,no,no,daniel,ethan,ellen,ashfaq,"aa: (180, 220)"
+34,barents_kara_seas,2020-07-10,aqua,2020-07-10  03:25,62.3005,82.6373,762500,237500,100,7,1,0.754,no,no,no,no,0.6,scattered,none,,no,no,daniel,minki,daniel,ashfaq,
+34,barents_kara_seas,2020-07-10,terra,2020-07-10  09:34,62.3005,82.6373,762500,237500,100,7,1,0.754,yes,no,yes,yes,1,thin,none,,no,no,daniel,minki,daniel,ashfaq,mk: a less fraction of clouds exist
+35,barents_kara_seas,2011-08-05,aqua,2011-08-05  06:28,63.0198,79.9533,1037500,337500,100,8,0.958,0.659,yes,no,no,yes,0.9,opaque,,,no,yes,daniel,ethan,none,ashfaq,
+35,barents_kara_seas,2011-08-05,terra,2011-08-05  09:22,63.0198,79.9533,1037500,337500,100,8,0.958,0.659,yes,no,no,yes,0.9,opaque,,,no,yes,daniel,ethan,none,ashfaq,
+36,barents_kara_seas,2020-07-01,aqua,2020-07-01  05:09,63.8384,79.6636,1062500,362500,100,7,0.96,0.848,yes,no,no,no,1,opaque,light,,no,yes,daniel,ethan,emma,daniel,dw: potential floe is too ambiguous
+36,barents_kara_seas,2020-07-01,terra,2020-07-01  09:40,63.8384,79.6636,1062500,362500,100,7,0.96,0.848,no,no,no,no,1,opaque,heavy,,no,no,daniel,ethan,emma,daniel,dw: potential floe is too ambiguous
+37,barents_kara_seas,2007-03-26,aqua,2007-03-26  04:57,66.6660,80.9542,912500,362500,100,3,1,0.824,yes,yes,yes,yes,0.8,scattered,moderate,,no,yes,daniel,minki,daniel,ashfaq,dw: landfast ice checked on Worldview
+37,barents_kara_seas,2007-03-26,terra,2007-03-26  09:28,66.6660,80.9542,912500,362500,100,3,1,0.824,yes,yes,yes,yes,1,scattered,light,,yes,yes,daniel,minki,daniel,ashfaq,
+38,barents_kara_seas,2014-08-02,aqua,2014-08-02  05:08,88.3397,78.7700,887500,837500,100,8,1,0.752,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+38,barents_kara_seas,2014-08-02,terra,2014-08-02  08:02,88.3397,78.7700,887500,837500,100,8,1,0.752,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+39,barents_kara_seas,2017-05-11,aqua,2017-05-11  07:05,61.7503,77.6344,1287500,387500,100,5,0.84,0.728,yes,no,yes,no,,thick,heavy,,,no,daniel,,none,,
+39,barents_kara_seas,2017-05-11,terra,2017-05-11  09:59,61.7503,77.6344,1287500,387500,100,5,0.84,0.728,yes,no,yes,no,,thick,heavy,,,yes,daniel,,none,,
+40,barents_kara_seas,2007-09-12,aqua,2007-09-12  05:35,12.7575,81.1491,812500,-512500,100,9,0.6,0.696,yes,no,no,yes,0.8,scattered,,,yes,yes,daniel,minki,none,ashfaq,no ice - check data
+40,barents_kara_seas,2007-09-12,terra,2007-09-12  13:23,12.7575,81.1491,812500,-512500,100,9,0.6,0.696,yes,no,no,yes,0.9,scattered,,,yes,yes,daniel,minki,none,ashfaq,no ice - check data
+41,barents_kara_seas,2015-06-18,terra,2015-06-18  06:26,78.5842,72.8108,1562500,1037500,100,6,1,0.733,no,no,no,no,1,scattered,,,no,yes,daniel,minki,none,ashfaq,
+41,barents_kara_seas,2015-06-18,aqua,2015-06-18  06:45,78.5842,72.8108,1562500,1037500,100,6,1,0.733,no,no,no,no,1,scattered,,,no,no,daniel,minki,none,ashfaq,
+42,barents_kara_seas,2021-09-10,aqua,2021-09-10  03:06,83.9910,80.6668,787500,637500,100,9,0.6,0.523,yes,no,no,yes,0.9,scattered,,,no,yes,daniel,minki,none,ashfaq,
+42,barents_kara_seas,2021-09-10,terra,2021-09-10  07:33,83.9910,80.6668,787500,637500,100,9,0.6,0.523,no,no,no,no,1,opaque,,,yes,yes,daniel,minki,none,ashfaq,
+43,beaufort_sea,2019-08-13,terra,2019-08-13  00:55,-154.6986,80.0961,-1012500,362500,100,8,1,0.850,yes,no,yes,yes,0.9,thin,moderate,,no,yes,daniel,minki,daniel,ashfaq,aa: might be more floes in the upper half of the image (dmw: floe boundaries there are too unclear to label confidently)
+43,beaufort_sea,2019-08-13,aqua,2019-08-13  16:12,-154.6986,80.0961,-1012500,362500,100,8,1,0.850,yes,no,yes,yes,0.4,thin,heavy,,no,yes,daniel,minki,daniel,ashfaq,
+44,beaufort_sea,2020-08-08,aqua,2020-08-08  20:59,-150.1799,74.6649,-1612500,437500,100,8,1,0.644,yes,no,yes,no,0.7,opaque,heavy,,no,no,daniel,minki,daniel,ashfaq,Ice floe-visible
+44,beaufort_sea,2020-08-08,terra,2020-08-08  22:16,-150.1799,74.6649,-1612500,437500,100,8,1,0.644,yes,no,yes,yes,1,opaque,moderate,,no,no,daniel,minki,daniel,ashfaq,Ice floe-visible; changed cloud fraction to 0.7
+45,beaufort_sea,2017-09-25,aqua,2017-09-25  20:10,-148.0791,78.3111,-1237500,287500,100,9,0.6,0.563,yes,no,no,yes,0.7,scattered,,,no,no,daniel,minki,none,ashfaq,
+45,beaufort_sea,2017-09-25,terra,2017-09-25  23:05,-148.0791,78.3111,-1237500,287500,100,9,0.6,0.563,no,no,no,yes,0.9,thick,,,no,yes,daniel,minki,none,ashfaq,
+46,beaufort_sea,2020-07-08,terra,2020-07-08  21:22,-142.5729,70.0574,-2162500,287500,100,7,1,0.476,yes,no,yes,yes,0.3,scattered,light,,no,no,daniel,minki,emma,daniel,
+46,beaufort_sea,2020-07-08,aqua,2020-07-08  21:40,-142.5729,70.0574,-2162500,287500,100,7,1,0.476,yes,no,yes,yes,0.3,scattered,light,,no,no,daniel,minki,emma,daniel,
+47,beaufort_sea,2022-03-02,aqua,2022-03-02  20:39,-141.3402,70.3343,-2137500,237500,100,3,1,0.887,yes,yes,yes,yes,0.9,opaque,light,,no,yes,daniel,minki,daniel,ashfaq,
+47,beaufort_sea,2022-03-02,terra,2022-03-02  21:51,-141.3402,70.3343,-2137500,237500,100,3,1,0.887,yes,yes,yes,yes,0.8,opaque,moderate,,no,no,daniel,minki,daniel,ashfaq,
+48,beaufort_sea,2021-04-27,terra,2021-04-27  21:39,-140.6122,70.1346,-2162500,212500,100,4,1,0.869,yes,yes,yes,yes,0,none,none,,yes,no,daniel,minki,daniel,ashfaq,
+48,beaufort_sea,2021-04-27,aqua,2021-04-27  21:58,-140.6122,70.1346,-2162500,212500,100,4,1,0.869,yes,yes,yes,yes,0,none,none,,yes,no,daniel,minki,daniel,ashfaq,
+49,beaufort_sea,2016-03-05,terra,2016-03-05  21:34,-140.5485,69.9115,-2187500,212500,100,3,1,0.889,yes,yes,yes,yes,0.7,thin,light,,no,no,daniel,minki,daniel,ashfaq,
+49,beaufort_sea,2016-03-05,aqua,2016-03-05  21:52,-140.5485,69.9115,-2187500,212500,100,3,1,0.889,yes,yes,yes,yes,0.7,thin,light,,no,no,daniel,minki,daniel,ashfaq,
+50,beaufort_sea,2007-09-02,terra,2007-09-02  21:03,-139.7334,71.9660,-1962500,162500,100,9,0.48,0.362,yes,no,yes,yes,0.9,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+50,beaufort_sea,2007-09-02,aqua,2007-09-02  21:22,-139.7334,71.9660,-1962500,162500,100,9,0.48,0.362,yes,no,yes,yes,0.9,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+51,beaufort_sea,2010-09-25,aqua,2010-09-25  20:41,-139.5538,76.9737,-1412500,112500,100,9,1,0.814,yes,no,yes,no,0.8,scattered,heavy,,no,no,daniel,minki,ethan,daniel,
+51,beaufort_sea,2010-09-25,terra,2010-09-25  21:57,-139.5538,76.9737,-1412500,112500,100,9,1,0.814,yes,no,yes,yes,0.8,scattered,heavy,,no,no,daniel,minki,ethan,daniel,
+52,beaufort_sea,2021-06-24,terra,2021-06-24  20:36,-137.3718,70.6605,-2112500,87500,100,6,0.56,0.647,yes,no,no,yes,0.9,scattered,heavy,,no,no,daniel,minki,daniel,ashfaq,
+52,beaufort_sea,2021-06-24,aqua,2021-06-24  20:57,-137.3718,70.6605,-2112500,87500,100,6,0.56,0.647,yes,no,yes,yes,0.9,scattered,light,,no,no,daniel,minki,daniel,ashfaq,
+53,beaufort_sea,2021-07-18,terra,2021-07-18  21:25,-136.7570,71.3424,-2037500,62500,100,7,0.92,0.781,yes,no,yes,yes,0.9,opaque,heavy,,no,no,daniel,minki,daniel,ashfaq,
+53,beaufort_sea,2021-07-18,aqua,2021-07-18  21:46,-136.7570,71.3424,-2037500,62500,100,7,0.92,0.781,yes,no,yes,yes,0.9,opaque,heavy,,no,yes,daniel,minki,daniel,ashfaq,
+54,beaufort_sea,2015-05-16,terra,2015-05-16  20:34,-136.6748,70.4441,-2137500,62500,100,5,1,0.682,yes,no,yes,yes,0,none,none,,no,no,daniel,minki,daniel,ashfaq,
+54,beaufort_sea,2015-05-16,aqua,2015-05-16  20:52,-136.6748,70.4441,-2137500,62500,100,5,1,0.682,yes,no,yes,yes,0,none,none,,no,no,daniel,minki,daniel,ashfaq,
+55,beaufort_sea,2007-04-24,terra,2007-04-24  20:33,-133.3252,70.4441,-2137500,-62500,100,4,1,0.850,yes,yes,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+55,beaufort_sea,2007-04-24,aqua,2007-04-24  20:51,-133.3252,70.4441,-2137500,-62500,100,4,1,0.850,yes,yes,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+56,beaufort_sea,2022-05-23,terra,2022-05-23  19:58,-132.6829,70.2121,-2162500,-87500,100,5,1,0.907,yes,yes,yes,yes,0.2,thin,light,,no,yes,daniel,minki,daniel,ashfaq,
+56,beaufort_sea,2022-05-23,aqua,2022-05-23  20:18,-132.6829,70.2121,-2162500,-87500,100,5,1,0.907,yes,yes,yes,yes,0.3,thin,light,,no,no,daniel,minki,daniel,ashfaq,
+57,beaufort_sea,2015-04-28,terra,2015-04-28  20:45,-132.5998,70.8849,-2087500,-87500,100,4,1,0.738,yes,yes,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+57,beaufort_sea,2015-04-28,aqua,2015-04-28  21:04,-132.5998,70.8849,-2087500,-87500,100,4,1,0.738,yes,yes,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+58,beaufort_sea,2019-08-08,aqua,2019-08-08  20:45,-131.3987,73.5753,-1787500,-112500,100,8,1,0.675,yes,no,yes,yes,0.9,scattered,heavy,,no,no,daniel,minki,daniel,ashfaq,
+58,beaufort_sea,2019-08-08,terra,2019-08-08  22:04,-131.3987,73.5753,-1787500,-112500,100,8,1,0.675,yes,no,yes,yes,0.9,scattered,heavy,,no,yes,daniel,minki,daniel,ashfaq,
+59,beaufort_sea,2017-05-11,aqua,2017-05-11  20:14,-129.9279,70.6022,-2112500,-187500,100,5,1,0.862,yes,yes,no,yes,1,thin,,,no,no,daniel,minki,none,ashfaq,
+59,beaufort_sea,2017-05-11,terra,2017-05-11  21:34,-129.9279,70.6022,-2112500,-187500,100,5,1,0.862,yes,yes,no,yes,1,thin,,,no,yes,daniel,minki,none,ashfaq,dmw: too much cloud cover over the water
+60,beaufort_sea,2019-03-19,terra,2019-03-19  20:14,-129.1176,71.0280,-2062500,-212500,100,3,1,0.924,no,no,no,no,1,thick,,,no,no,daniel,minki,none,ashfaq,
+60,beaufort_sea,2019-03-19,aqua,2019-03-19  20:33,-129.1176,71.0280,-2062500,-212500,100,3,1,0.924,no,no,no,no,1,thick,,,no,no,daniel,minki,none,ashfaq,
+61,beaufort_sea,2008-06-13,aqua,2008-06-13  19:14,-128.9667,75.7981,-1537500,-162500,100,6,1,0.584,yes,no,yes,yes,0.3,thin,light,,no,no,daniel,minki,daniel,ashfaq,
+61,beaufort_sea,2008-06-13,terra,2008-06-13  22:10,-128.9667,75.7981,-1537500,-162500,100,6,1,0.584,yes,no,yes,yes,0.5,thin,light,,yes,yes,daniel,minki,daniel,ashfaq,
+62,beaufort_sea,2011-06-08,terra,2011-06-08  20:20,-128.4312,71.0036,-2062500,-237500,100,6,1,0.377,yes,yes,yes,yes,0.2,scattered,moderate,,no,no,daniel,minki,minki,daniel,removed labeled floes that were too small or too similar to clouds
+62,beaufort_sea,2011-06-08,aqua,2011-06-08  20:38,-128.4312,71.0036,-2062500,-237500,100,6,1,0.377,yes,yes,yes,yes,0.2,scattered,moderate,,no,no,daniel,minki,minki,daniel,removed labeled floes that were too small or too similar to clouds
+63,beaufort_sea,2007-07-11,aqua,2007-07-11  19:26,-128.1572,75.5467,-1562500,-187500,100,7,1,0.815,yes,no,yes,yes,0.1,scattered,light,,no,no,daniel,minki,daniel,ashfaq,aa: more floes can be identified but the best one so far!
+63,beaufort_sea,2007-07-11,terra,2007-07-11  20:44,-128.1572,75.5467,-1562500,-187500,100,7,1,0.815,yes,no,yes,yes,0.1,scattered,light,,no,no,daniel,minki,daniel,ashfaq,
+64,bering_chukchi_seas,2015-07-16,aqua,2015-07-16  22:01,-167.0472,73.3682,-1537500,962500,100,7,0.56,0.455,yes,no,no,yes,0.8,thin,,,no,no,daniel,minki,none,ashfaq,dw: floes too small to label
+64,bering_chukchi_seas,2015-07-16,terra,2015-07-16  23:20,-167.0472,73.3682,-1537500,962500,100,7,0.56,0.455,yes,no,no,yes,0.8,thin,,,no,yes,daniel,minki,none,ashfaq,dw: floes too small to label
+65,bering_chukchi_seas,2008-05-07,aqua,2008-05-07  00:43,-178.3540,62.1340,-2237500,2112500,100,5,1,0.791,yes,no,yes,no,1,opaque,heavy,,no,no,daniel,minki,daniel,ashfaq,aa: more ice floes can be identified
+65,bering_chukchi_seas,2008-05-07,terra,2008-05-07  23:34,-178.3540,62.1340,-2237500,2112500,100,5,1,0.791,yes,no,yes,no,1,opaque,heavy,,no,no,daniel,minki,daniel,ashfaq,
+66,bering_chukchi_seas,2011-03-19,aqua,2011-03-19  00:07,-177.3524,62.2707,-2262500,2062500,100,3,0.76,0.577,no,no,no,no,1,opaque,,,no,no,ethan,daniel,none,ashfaq,
+66,bering_chukchi_seas,2011-03-19,terra,2011-03-19  22:57,-177.3524,62.2707,-2262500,2062500,100,3,0.76,0.577,no,no,no,no,0.9,opaque,,,no,no,ethan,daniel,none,ashfaq,Changed cloud fraction from 0.8 to 0.9
+67,bering_chukchi_seas,2008-06-23,aqua,2008-06-23  00:02,-175.1634,68.9406,-1762500,1487500,100,6,0.72,0.511,yes,no,yes,yes,0.9,thin,light,,no,no,daniel,minki,daniel,ashfaq,
+67,bering_chukchi_seas,2008-06-23,terra,2008-06-23  22:50,-175.1634,68.9406,-1762500,1487500,100,6,0.72,0.511,yes,no,yes,yes,0.6,thin,light,,no,no,daniel,minki,daniel,ashfaq,
+68,bering_chukchi_seas,2015-03-20,aqua,2015-03-20  01:08,-173.0888,63.3487,-2312500,1812500,100,3,1,0.602,yes,no,yes,yes,0.9,thin,light,,yes,no,ethan,daniel,daniel,ashfaq,Reduced cloud fraction from 1 to 0.9. No landfast ice. Image quality poor.; aa: is that a huge floe on top?
+68,bering_chukchi_seas,2015-03-20,terra,2015-03-20  23:58,-173.0888,63.3487,-2312500,1812500,100,3,1,0.602,yes,no,yes,yes,0.9,thin,light,,yes,yes,ethan,daniel,daniel,ashfaq,Reduced cloud fraction from 1 to 0.9. No landfast ice. Image quality poor.
+69,bering_chukchi_seas,2013-04-23,aqua,2013-04-23  00:21,-172.8038,58.2386,-2787500,2162500,100,4,0.8,0.682,yes,no,yes,yes,0.7,thin,moderate,,yes,no,ethan,daniel,daniel,ashfaq,No landfast ice visible. Reduced cloud fraction from 1 to 0.7
+69,bering_chukchi_seas,2013-04-23,terra,2013-04-23  23:11,-172.8038,58.2386,-2787500,2162500,100,4,0.8,0.682,yes,no,yes,yes,0.8,thin,heavy,,no,no,ethan,daniel,daniel,ashfaq,No landfast ice visible. Reduced cloud fraction from 1 to 0.8
+70,bering_chukchi_seas,2012-06-07,aqua,2012-06-07  00:18,-172.1786,60.6539,-2587500,1962500,100,6,1,0.456,no,no,no,no,0.8,thin,heavy,,no,no,ethan,daniel,daniel,ashfaq,
+70,bering_chukchi_seas,2012-06-07,terra,2012-06-07  23:09,-172.1786,60.6539,-2587500,1962500,100,6,1,0.456,yes,yes,yes,yes,1,opaque,moderate,,no,no,ethan,daniel,daniel,ashfaq,
+71,bering_chukchi_seas,2009-05-23,aqua,2009-05-23  00:17,-171.1796,61.8245,-2512500,1837500,100,5,1,0.530,yes,yes,yes,yes,0.1,thin,moderate,,no,no,ethan,daniel,emma,daniel,
+71,bering_chukchi_seas,2009-05-23,terra,2009-05-23  23:05,-171.1796,61.8245,-2512500,1837500,100,5,1,0.530,yes,yes,yes,yes,1,thin,none,,no,no,ethan,daniel,emma,daniel,"Changed cloud frac from 0 to 0.1, none to thin; aa: (320, 140)"
+72,bering_chukchi_seas,2008-04-18,aqua,2008-04-18  00:11,-169.7731,58.6084,-2862500,1987500,100,4,0.96,0.819,no,no,no,no,1,opaque,,,no,no,ethan,daniel,none,ashfaq,
+72,bering_chukchi_seas,2008-04-18,terra,2008-04-18  23:04,-169.7731,58.6084,-2862500,1987500,100,4,0.96,0.819,no,no,no,no,1,opaque,,,no,no,ethan,daniel,none,ashfaq,
+73,bering_chukchi_seas,2012-05-13,terra,2012-05-13  23:15,-169.1392,61.9700,-2562500,1737500,100,5,1,0.657,yes,no,yes,no,1,thin,heavy,,no,no,ethan,daniel,daniel,ashfaq,
+73,bering_chukchi_seas,2012-05-13,aqua,2012-05-13  23:30,-169.1392,61.9700,-2562500,1737500,100,5,1,0.657,yes,no,yes,no,1,thin,heavy,,no,no,ethan,daniel,daniel,ashfaq,"Ice floes are actually visible here. Add to floe labeling.; aa: (200, 275)"
+74,bering_chukchi_seas,2013-08-17,terra,2013-08-17  22:42,-168.3664,73.1239,-1537500,1012500,100,8,0.56,0.403,no,no,no,yes,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+74,bering_chukchi_seas,2013-08-17,aqua,2013-08-17  23:02,-168.3664,73.1239,-1537500,1012500,100,8,0.56,0.403,no,no,no,yes,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+75,bering_chukchi_seas,2012-05-23,terra,2012-05-23  22:14,-168.3566,62.9992,-2487500,1637500,100,5,0.957,0.452,yes,yes,yes,yes,1,thin,moderate,,no,no,ethan,daniel,daniel,ashfaq,
+75,bering_chukchi_seas,2012-05-23,aqua,2012-05-23  22:29,-168.3566,62.9992,-2487500,1637500,100,5,0.957,0.452,yes,yes,yes,yes,1,thin,heavy,,no,yes,ethan,daniel,daniel,ashfaq,
+76,bering_chukchi_seas,2016-04-15,terra,2016-04-15  23:10,-165.9638,60.3738,-2812500,1687500,100,4,0.833,0.577,yes,yes,no,yes,0.8,scattered,heavy,,no,no,ethan,daniel,none,ashfaq,"Reduced cloud frac from 1 to 0.8, cloud type to scattered. No floes visible."
+76,bering_chukchi_seas,2016-04-15,aqua,2016-04-15  23:23,-165.9638,60.3738,-2812500,1687500,100,4,0.833,0.577,yes,yes,no,yes,0.8,scattered,heavy,,no,no,ethan,daniel,none,ashfaq,"Reduced cloud frac from 1 to 0.8, cloud type to scattered. No floes visible."
+77,bering_chukchi_seas,2018-07-23,terra,2018-07-23  22:37,-165.4464,72.5955,-1637500,962500,100,7,0.64,0.466,yes,no,yes,yes,0.5,thin,none,,no,no,ethan,daniel,daniel,ashfaq,No landfast ice visible.
+77,bering_chukchi_seas,2018-07-23,aqua,2018-07-23  22:56,-165.4464,72.5955,-1637500,962500,100,7,0.64,0.466,yes,no,yes,yes,0.4,thin,none,,no,no,ethan,daniel,daniel,ashfaq,No landfast ice visible.
+78,bering_chukchi_seas,2019-03-04,terra,2019-03-04  22:38,-165.1960,66.6835,-2212500,1287500,100,3,1,0.436,no,yes,no,yes,1,thin,,,no,no,daniel,minki,none,ashfaq,
+78,bering_chukchi_seas,2019-03-04,aqua,2019-03-04  22:54,-165.1960,66.6835,-2212500,1287500,100,3,1,0.436,no,yes,no,yes,1,thin,,,no,no,daniel,minki,none,ashfaq,
+79,bering_chukchi_seas,2011-06-14,terra,2011-06-14  23:00,-164.9696,71.8975,-1712500,987500,100,6,0.92,0.717,yes,no,no,no,1,scattered,,,no,no,daniel,minki,none,ashfaq,"dw: some likely ice visible, edges too indistinct to label"
+79,bering_chukchi_seas,2011-06-14,aqua,2011-06-14  23:19,-164.9696,71.8975,-1712500,987500,100,6,0.92,0.717,yes,no,no,no,1,scattered,,,no,no,daniel,minki,none,ashfaq,"dw: some likely ice visible, edges too indistinct to label"
+80,bering_chukchi_seas,2020-08-14,aqua,2020-08-14  22:00,-164.2914,73.8300,-1537500,862500,100,8,0.44,0.400,yes,no,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+80,bering_chukchi_seas,2020-08-14,terra,2020-08-14  23:18,-164.2914,73.8300,-1537500,862500,100,8,0.44,0.400,yes,no,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,aa: missing detected floes from its Aqua counterpart (dmw: floes are either too small or too obscured to label)
+81,bering_chukchi_seas,2020-06-28,terra,2020-06-28  22:24,-164.2612,71.5059,-1762500,987500,100,6,0.84,0.594,yes,no,yes,yes,0.3,opaque,light,,no,no,ethan,daniel,daniel,ashfaq,No landfast ice visible.
+81,bering_chukchi_seas,2020-06-28,aqua,2020-06-28  22:42,-164.2612,71.5059,-1762500,987500,100,6,0.84,0.594,yes,no,yes,yes,0.3,thin,light,,no,no,ethan,daniel,daniel,ashfaq,No landfast ice visible.
+82,bering_chukchi_seas,2015-07-12,aqua,2015-07-12  22:25,-163.1416,73.2348,-1612500,862500,100,7,0.72,0.579,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+82,bering_chukchi_seas,2015-07-12,terra,2015-07-12  23:44,-163.1416,73.2348,-1612500,862500,100,7,0.72,0.579,no,no,no,no,1,opaque,,,no,yes,daniel,minki,none,ashfaq,
+83,bering_chukchi_seas,2018-07-26,aqua,2018-07-26  21:48,-161.7371,72.9378,-1662500,837500,100,7,0.96,0.497,yes,no,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+83,bering_chukchi_seas,2018-07-26,terra,2018-07-26  23:08,-161.7371,72.9378,-1662500,837500,100,7,0.96,0.497,yes,no,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+84,bering_chukchi_seas,2007-07-21,aqua,2007-07-21  21:41,-162.0875,73.1393,-1637500,837500,100,7,0.52,0.378,yes,no,yes,yes,0.9,thin,moderate,,yes,yes,daniel,minki,daniel,ashfaq,
+84,bering_chukchi_seas,2007-07-21,terra,2007-07-21  23:00,-162.0875,73.1393,-1637500,837500,100,7,0.52,0.378,yes,no,yes,yes,0.9,thin,moderate,,yes,no,daniel,minki,daniel,ashfaq,
+85,east_siberian_sea,2009-09-03,terra,2009-09-03  01:39,-177.6141,78.2797,-937500,862500,100,9,1,0.493,no,no,no,no,0.9,opaque,,,no,no,minki,emma,none,ashfaq,
+85,east_siberian_sea,2009-09-03,aqua,2009-09-03  21:53,-177.6141,78.2797,-937500,862500,100,9,1,0.493,no,no,no,no,0.9,opaque,,,no,no,minki,emma,none,ashfaq,
+86,east_siberian_sea,2006-09-27,terra,2006-09-27  00:01,-173.5956,74.0076,-1362500,1087500,100,9,0.96,0.523,yes,no,yes,yes,0.9,opaque,none,,no,no,minki,emma,daniel,ashfaq,one or two floes visible
+86,east_siberian_sea,2006-09-27,aqua,2006-09-27  23:26,-173.5956,74.0076,-1362500,1087500,100,9,0.96,0.523,no,no,no,yes,0.6,scattered,none,,no,no,minki,emma,daniel,ashfaq,obscured
+87,east_siberian_sea,2018-08-28,terra,2018-08-28  00:45,-173.4181,77.2378,-1087500,862500,100,8,1,0.427,no,no,no,no,0.9,opaque,heavy,,no,no,minki,emma,daniel,ashfaq,
+87,east_siberian_sea,2018-08-28,aqua,2018-08-28  22:32,-173.4181,77.2378,-1087500,862500,100,8,1,0.427,yes,no,yes,yes,0.7,thin,moderate,,no,no,minki,emma,daniel,ashfaq,
+88,east_siberian_sea,2011-08-15,aqua,2011-08-15  23:33,-177.8524,76.9898,-1037500,962500,100,8,1,0.818,yes,no,yes,yes,0.3,thin,light,,no,yes,daniel,,,,
+88,east_siberian_sea,2011-08-15,terra,2011-08-15  01:45,-177.8524,76.9898,-1037500,962500,100,8,1,0.818,yes,no,no,yes,0.8,thin,heavy,,no,yes,daniel,,,,
+89,east_siberian_sea,2014-05-11,aqua,2014-05-11  01:20,146.8644,76.0355,-312500,1487500,100,5,1,0.777,yes,yes,no,yes,0.7,opaque,,,no,no,minki,emma,none,ashfaq,dw: sea ice floes are all sub-pixel resolution
+89,east_siberian_sea,2014-05-11,terra,2014-05-11  02:37,146.8644,76.0355,-312500,1487500,100,5,1,0.777,yes,yes,no,yes,0.7,opaque,,,no,no,minki,emma,none,ashfaq,"aa: (380, 240)?"
+90,east_siberian_sea,2015-07-16,aqua,2015-07-16  00:36,147.3554,77.6429,-287500,1312500,100,7,1,0.597,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+90,east_siberian_sea,2015-07-16,terra,2015-07-16  03:32,147.3554,77.6429,-287500,1312500,100,7,1,0.597,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+91,east_siberian_sea,2016-05-25,aqua,2016-05-25  01:12,148.2665,75.4926,-362500,1537500,100,5,1,0.734,yes,yes,no,no,0.9,opaque,,,no,no,minki,emma,none,ashfaq,"with this and a few others, had to check QGIS and worldview to see if it was landfast ice"
+91,east_siberian_sea,2016-05-25,terra,2016-05-25  02:30,148.2665,75.4926,-362500,1537500,100,5,1,0.734,yes,yes,no,no,0.9,opaque,,,no,no,minki,emma,none,ashfaq,aa: manual label looks quite strange compared to the true and false color image
+92,east_siberian_sea,2020-03-03,aqua,2020-03-03  01:00,148.9406,73.3495,-437500,1762500,100,3,1,0.927,yes,yes,no,no,1,opaque,,,no,yes,minki,emma,none,ashfaq,Rounded 0.95 up to 1; changed artifacts to yes (es) also can't really see any ice? but leaving minki's comments since you can see ice in the terra one ?
+92,east_siberian_sea,2020-03-03,terra,2020-03-03  02:18,148.9406,73.3495,-437500,1762500,100,3,1,0.927,yes,yes,no,no,1,opaque,,,no,no,minki,emma,none,ashfaq,Rounded 0.95 up to 1
+93,east_siberian_sea,2018-04-22,aqua,2018-04-22  01:07,150.4993,75.8202,-412500,1487500,100,4,1,0.940,yes,yes,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,checked on map. patch of ice at top of image is landfast ice. near island.
+93,east_siberian_sea,2018-04-22,terra,2018-04-22  02:24,150.4993,75.8202,-412500,1487500,100,4,1,0.940,yes,yes,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,checked on map. patch of ice at top of image is landfast ice. near island.
+94,east_siberian_sea,2015-06-30,aqua,2015-06-30  00:36,150.6422,75.1025,-437500,1562500,100,6,1,0.687,no,no,no,no,0.9,opaque,,,no,yes,minki,emma,none,ashfaq,changed cloud_category from thick to opaque es
+94,east_siberian_sea,2015-06-30,terra,2015-06-30  01:54,150.6422,75.1025,-437500,1562500,100,6,1,0.687,no,no,no,no,0.9,opaque,,,no,yes,minki,emma,none,ashfaq,changed cloud_category from thick to opaque es; aa: manual label looks quite strange compared to the true and false color image
+95,east_siberian_sea,2022-05-20,aqua,2022-05-20  01:41,151.1328,75.5395,-437500,1512500,100,5,1,0.926,yes,yes,yes,yes,0.8,thin,moderate,,no,no,minki,emma,daniel,ashfaq,"aa: (100, 350)"
+95,east_siberian_sea,2022-05-20,terra,2022-05-20  02:56,151.1328,75.5395,-437500,1512500,100,5,1,0.926,yes,yes,yes,yes,0.8,thin,moderate,,no,no,minki,emma,daniel,ashfaq,
+96,east_siberian_sea,2014-04-27,aqua,2014-04-27  01:06,152.2717,75.6919,-462500,1487500,100,4,1,0.914,no,no,no,no,0.8,opaque,,,yes,no,minki,emma,none,ashfaq,changed cloud_category from thick to opaque es
+96,east_siberian_sea,2014-04-27,terra,2014-04-27  02:23,152.2717,75.6919,-462500,1487500,100,4,1,0.914,no,no,no,no,0.8,opaque,,,yes,no,minki,emma,none,ashfaq,changed cloud_category from thick to opaque es
+97,east_siberian_sea,2006-06-11,aqua,2006-06-11  01:34,154.5108,74.5432,-562500,1587500,100,6,1,0.686,yes,yes,yes,yes,0.5,thin,heavy,,no,no,minki,emma,daniel,ashfaq,
+97,east_siberian_sea,2006-06-11,terra,2006-06-11  02:53,154.5108,74.5432,-562500,1587500,100,6,1,0.686,yes,yes,yes,yes,0.8,thin,moderate,,no,no,minki,emma,daniel,ashfaq,
+98,east_siberian_sea,2019-06-15,aqua,2019-06-15  01:37,154.9424,76.1936,-512500,1412500,100,6,1,0.713,yes,no,yes,yes,0.9,thin,moderate,,no,no,minki,emma,daniel,ashfaq,changed visible_sea_ice to yes es; aa: more floes can be detecetd on top right regions
+98,east_siberian_sea,2019-06-15,terra,2019-06-15  02:54,154.9424,76.1936,-512500,1412500,100,6,1,0.713,yes,no,yes,yes,0.9,thin,moderate,,no,no,minki,emma,daniel,ashfaq,changed visible_sea_ice to yes es
+99,east_siberian_sea,2007-07-23,aqua,2007-07-23  00:04,158.8187,76.0654,-612500,1387500,100,7,1,0.500,yes,no,yes,yes,0.5,thin,light,,no,no,minki,emma,daniel,ashfaq,"patches of ice, may or may not actually be floes. dw: labeled some objects that seem distinct, but they are borderline"
+99,east_siberian_sea,2007-07-23,terra,2007-07-23  03:00,158.8187,76.0654,-612500,1387500,100,7,1,0.500,yes,no,yes,yes,0.8,thin,light,,no,yes,minki,emma,daniel,ashfaq,"es: changed cloud fraction from 0.3 to 0.5; dw: labeled a few objects, but this is new ice and is very early in the formation stages."
+100,east_siberian_sea,2007-03-26,terra,2007-03-26  01:17,165.0378,70.5863,-1062500,1837500,100,3,1,0.927,yes,yes,yes,no,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,checked on map. close enough to Russian coast that I assume the visible ice sheet is landfast ice
+100,east_siberian_sea,2007-03-26,aqua,2007-03-26  01:35,165.0378,70.5863,-1062500,1837500,100,3,1,0.927,yes,yes,yes,no,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,checked on map. close enough to Russian coast that I assume the visible ice sheet is landfast ice
+101,east_siberian_sea,2020-03-30,terra,2020-03-30  00:22,168.9705,70.5625,-1187500,1762500,100,3,1,0.895,yes,no,no,no,1,opaque,,,no,no,minki,emma,,ashfaq,Rounded 0.95 up to 1; dw: changed visible floes to no since floes to heavily obscured to confidently label
+101,east_siberian_sea,2020-03-30,aqua,2020-03-30  00:40,168.9705,70.5625,-1187500,1762500,100,3,1,0.895,yes,no,no,no,1,opaque,,,no,no,minki,emma,,ashfaq,"Rounded 0.95 up to 1; dw: changed visible floes to no since floes to heavily obscured to confidently label; aa: I agree, I first also thought those two are visible floes"
+102,east_siberian_sea,2022-07-02,terra,2022-07-02  00:59,155.0136,71.6093,-687500,1887500,100,7,1,0.855,no,no,no,yes,1,opaque,,,no,no,daniel,minki,,ashfaq,
+102,east_siberian_sea,2022-07-02,aqua,2022-07-02  01:14,155.0136,71.6093,-687500,1887500,100,7,1,0.855,no,no,no,yes,1,opaque,,,no,no,daniel,minki,,ashfaq,
+103,east_siberian_sea,2010-09-29,terra,2010-09-29  01:46,170.8584,75.6919,-912500,1262500,100,9,1,0.855,yes,no,no,yes,0.8,opaque,light,,no,no,minki,emma,emma,daniel,
+103,east_siberian_sea,2010-09-29,aqua,2010-09-29  23:34,170.8584,75.6919,-912500,1262500,100,9,1,0.855,no,no,no,no,0.7,opaque,heavy,,no,yes,minki,emma,emma,daniel,added floe that was marked in the terra image
+104,east_siberian_sea,2017-04-17,terra,2017-04-17  00:58,174.3363,70.3447,-1362500,1662500,100,4,1,0.890,yes,yes,yes,yes,0.2,thin,light,,yes,no,minki,emma,daniel,ashfaq,
+104,east_siberian_sea,2017-04-17,aqua,2017-04-17  01:16,174.3363,70.3447,-1362500,1662500,100,4,1,0.890,yes,yes,yes,yes,0.2,thin,light,,yes,no,minki,emma,daniel,ashfaq,aa: a few floes are clearer here compared to its Aqua counterpart
+105,east_siberian_sea,2018-08-09,terra,2018-08-09  00:15,176.1432,75.5178,-1037500,1187500,100,8,1,0.729,yes,no,yes,yes,0.4,thin,moderate,,no,yes,minki,emma,daniel,ashfaq,
+105,east_siberian_sea,2018-08-09,aqua,2018-08-09  23:40,176.1432,75.5178,-1037500,1187500,100,8,1,0.729,yes,no,yes,yes,0.1,thin,none,,no,no,minki,emma,daniel,ashfaq,Rounded 0.05 up to 0.1; aa: I think the top center one is cloud
+106,greenland_sea,2014-09-11,aqua,2014-09-11  10:55,-13.4310,78.7934,637500,-1037500,100,9,0.92,0.715,yes,yes,yes,yes,0.9,scattered,moderate,,no,no,daniel,minki,daniel,ashfaq,
+106,greenland_sea,2014-09-11,terra,2014-09-11  13:49,-13.4310,78.7934,637500,-1037500,100,9,0.92,0.715,yes,yes,yes,yes,0.9,scattered,moderate,,no,no,daniel,minki,daniel,ashfaq,
+107,greenland_sea,2021-05-06,terra,2021-05-06  13:18,-22.3062,69.5731,862500,-2062500,100,5,1,0.772,yes,yes,yes,yes,0.9,scattered,moderate,,no,no,daniel,minki,daniel,ashfaq,
+107,greenland_sea,2021-05-06,aqua,2021-05-06  13:38,-22.3062,69.5731,862500,-2062500,100,5,1,0.772,yes,yes,yes,yes,0.9,scattered,moderate,,no,no,daniel,minki,daniel,ashfaq,
+108,greenland_sea,2018-06-10,terra,2018-06-10  13:03,-20.9245,72.3157,787500,-1762500,100,6,1,0.672,yes,yes,yes,yes,0.6,thin,none,,no,no,minki,ellen,daniel,ashfaq,
+108,greenland_sea,2018-06-10,aqua,2018-06-10  13:20,-20.9245,72.3157,787500,-1762500,100,6,1,0.672,yes,yes,yes,yes,0.6,thin,none,,no,no,minki,ellen,daniel,ashfaq,"aa: very complicated image, but I think there is a flow in (320, 120)"
+109,greenland_sea,2022-07-28,aqua,2022-07-28  11:41,-16.8375,77.0949,662500,-1237500,100,7,1,0.759,yes,yes,yes,yes,0.3,scattered,none,,no,no,minki,ellen,daniel,ashfaq,"aa: (160, 110)"
+109,greenland_sea,2022-07-28,terra,2022-07-28  14:43,-16.8375,77.0949,662500,-1237500,100,7,1,0.759,yes,yes,yes,yes,0.5,scattered,light,,no,yes,minki,ellen,daniel,ashfaq,changed from 0.5 to 0.6
+110,greenland_sea,2017-08-05,aqua,2017-08-05  11:25,-15.0378,78.7139,612500,-1062500,100,8,1,0.675,yes,yes,yes,yes,1,thin,moderate,,no,no,minki,ellen,emma,daniel,added a few floes
+110,greenland_sea,2017-08-05,terra,2017-08-05  14:19,-15.0378,78.7139,612500,-1062500,100,8,1,0.675,yes,yes,yes,yes,1,thin,moderate,,no,no,minki,ellen,emma,daniel,added floes
+111,greenland_sea,2012-06-23,aqua,2012-06-23  11:55,-14.2260,78.0885,662500,-1112500,100,6,1,0.805,yes,yes,yes,yes,0.1,thin,none,,yes,no,daniel,minki,daniel,ashfaq,"aa: (300, 70)"
+111,greenland_sea,2012-06-23,terra,2012-06-23  14:50,-14.2260,78.0885,662500,-1112500,100,6,1,0.805,yes,yes,yes,yes,0.2,thin,none,,yes,no,daniel,minki,daniel,ashfaq,
+112,greenland_sea,2012-04-04,aqua,2012-04-04  11:55,-13.4732,73.9914,912500,-1487500,100,4,0.96,0.686,yes,no,yes,yes,0.3,scattered,none,,no,no,daniel,minki,daniel,ashfaq,
+112,greenland_sea,2012-04-04,terra,2012-04-04  13:12,-13.4732,73.9914,912500,-1487500,100,4,0.96,0.686,yes,no,yes,yes,0.3,scattered,none,,no,no,daniel,minki,daniel,ashfaq,
+113,greenland_sea,2014-08-10,aqua,2014-08-10  10:55,-12.4396,78.6720,662500,-1037500,100,8,0.68,0.628,no,no,no,no,1,scattered,,,no,no,daniel,minki,none,ashfaq,aa: few floes are visible but strong presence of cloud might interfere with the confidence level
+113,greenland_sea,2014-08-10,terra,2014-08-10  13:49,-12.4396,78.6720,662500,-1037500,100,8,0.68,0.628,yes,no,yes,yes,1,scattered,light,,no,yes,daniel,minki,daniel,ashfaq,aa: more floes can be detecetd in the same region where two are detected
+114,greenland_sea,2022-09-19,aqua,2022-09-19  11:46,-11.4820,79.3721,637500,-962500,100,9,1,0.716,no,no,no,no,1,opaque,,,no,yes,minki,ellen,none,ashfaq,
+114,greenland_sea,2022-09-19,terra,2022-09-19  14:59,-11.4820,79.3721,637500,-962500,100,9,1,0.716,no,no,no,no,1,opaque,,,no,yes,minki,ellen,none,ashfaq,
+115,greenland_sea,2010-07-28,aqua,2010-07-28  11:07,-9.8061,76.6442,837500,-1187500,100,7,1,0.525,yes,no,yes,yes,0.2,thin,light,,no,no,minki,ellen,daniel,ashfaq,
+115,greenland_sea,2010-07-28,terra,2010-07-28  14:01,-9.8061,76.6442,837500,-1187500,100,7,1,0.525,yes,no,yes,yes,0.3,thin,light,,no,no,minki,ellen,daniel,ashfaq,
+116,greenland_sea,2006-06-16,aqua,2006-06-16  10:10,-9.1302,80.7635,587500,-812500,100,6,1,0.644,yes,no,yes,yes,1,thin,moderate,,no,yes,minki,ellen,daniel,ashfaq,changed from 1 to 0.9
+116,greenland_sea,2006-06-16,terra,2006-06-16  14:43,-9.1302,80.7635,587500,-812500,100,6,1,0.644,yes,no,yes,no,0.9,thin,heavy,,no,no,minki,ellen,daniel,ashfaq,verified landfast ice via worldview; aa: that was such an elite catch!
+117,greenland_sea,2008-09-01,aqua,2008-09-01  09:24,-7.7218,80.3061,637500,-837500,100,9,1,0.435,yes,no,yes,yes,0.9,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+117,greenland_sea,2008-09-01,terra,2008-09-01  13:54,-7.7218,80.3061,637500,-837500,100,9,1,0.435,yes,no,yes,yes,1,thin,light,,no,yes,daniel,minki,daniel,ashfaq,dmw: floe split by artiface; floe outline represents estimate of true shape
+118,greenland_sea,2015-04-30,aqua,2015-04-30  11:01,-7.6404,76.5583,887500,-1162500,100,4,0.76,0.738,yes,no,yes,yes,0.9,scattered,heavy,,no,no,minki,ellen,daniel,ashfaq,changed thin to scattered
+118,greenland_sea,2015-04-30,terra,2015-04-30  13:55,-7.6404,76.5583,887500,-1162500,100,4,0.76,0.738,yes,no,yes,yes,0.9,scattered,heavy,,no,no,minki,ellen,daniel,ashfaq,changed thin to scattered
+119,greenland_sea,2022-07-23,aqua,2022-07-23  11:23,-4.8304,78.4105,812500,-962500,100,7,0.96,0.647,yes,no,yes,yes,0.7,opaque,moderate,,no,no,minki,ellen,ethan,daniel,
+119,greenland_sea,2022-07-23,terra,2022-07-23  14:24,-4.8304,78.4105,812500,-962500,100,7,0.96,0.647,yes,no,yes,yes,0.8,opaque,moderate,,no,yes,minki,ellen,ethan,daniel,
+120,greenland_sea,2009-03-09,aqua,2009-03-09  10:34,-4.6987,78.0885,837500,-987500,100,3,0.88,0.725,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+120,greenland_sea,2009-03-09,terra,2009-03-09  13:25,-4.6987,78.0885,837500,-987500,100,3,0.88,0.725,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+121,greenland_sea,2012-04-06,aqua,2012-04-06  11:43,-4.5739,77.7666,862500,-1012500,100,4,0.92,0.717,yes,no,yes,yes,0.2,thin,none,,yes,no,minki,ellen,daniel,ashfaq,
+121,greenland_sea,2012-04-06,terra,2012-04-06  12:59,-4.5739,77.7666,862500,-1012500,100,4,0.92,0.717,yes,no,yes,yes,0.2,thin,none,,yes,no,minki,ellen,daniel,ashfaq,
+122,greenland_sea,2007-03-27,aqua,2007-03-27  10:36,-2.4540,78.6026,837500,-912500,100,3,0.92,0.631,yes,no,yes,yes,0.8,scattered,heavy,,no,no,daniel,minki,daniel,ashfaq,
+122,greenland_sea,2007-03-27,terra,2007-03-27  13:30,-2.4540,78.6026,837500,-912500,100,3,0.92,0.631,yes,no,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+123,greenland_sea,2015-05-13,aqua,2015-05-13  10:30,-2.3215,77.9569,887500,-962500,100,5,0.52,0.568,yes,no,yes,yes,0.7,thin,moderate,,no,no,minki,ellen,none,ashfaq,"aa: (40, 370) (dmw: fixed)"
+123,greenland_sea,2015-05-13,terra,2015-05-13  13:24,-2.3215,77.9569,887500,-962500,100,5,0.52,0.568,yes,no,yes,yes,0.7,thin,moderate,,no,no,minki,ellen,none,ashfaq,"aa: (40, 370), more floes can be detected (dmw: fixed)"
+124,greenland_sea,2016-08-11,aqua,2016-08-11  09:40,-1.8183,79.7404,762500,-812500,100,8,1,0.656,no,no,no,yes,0.8,opaque,,,no,no,minki,ellen,none,ashfaq,
+124,greenland_sea,2016-08-11,terra,2016-08-11  14:13,-1.8183,79.7404,762500,-812500,100,8,1,0.656,yes,no,yes,yes,1,opaque,light,,no,no,minki,ellen,daniel,ashfaq,
+125,greenland_sea,2013-05-21,aqua,2013-05-21  10:42,-1.4879,77.4784,937500,-987500,100,5,0.48,0.449,no,no,no,no,0.7,opaque,,,yes,no,minki,ellen,none,ashfaq,
+125,greenland_sea,2013-05-21,terra,2013-05-21  13:36,-1.4879,77.4784,937500,-987500,100,5,0.48,0.449,yes,no,yes,yes,1,opaque,light,,yes,no,minki,ellen,daniel,ashfaq,
+126,greenland_sea,2009-03-07,aqua,2009-03-07  12:23,-15.2126,70.8930,1037500,-1812500,100,3,0.64,0.441,,,,,,,,,,,,,,,
+126,greenland_sea,2009-03-07,terra,2009-03-07  13:39,-15.2126,70.8930,1037500,-1812500,100,3,0.64,0.441,,,,,,,,,,,,,,,
+127,hudson_bay,2019-03-27,terra,2019-03-27  17:49,-94.3276,60.3754,-2487500,-2137500,100,3,1,0.871,yes,yes,no,yes,1,thin,,,no,yes,daniel,minki,none,ashfaq,
+127,hudson_bay,2019-03-27,aqua,2019-03-27  19:40,-94.3276,60.3754,-2487500,-2137500,100,3,1,0.871,yes,yes,no,yes,1,thin,,,no,no,daniel,minki,none,ashfaq,mk: artifacts here
+128,hudson_bay,2019-04-15,terra,2019-04-15  18:20,-91.9847,57.8530,-2612500,-2437500,100,4,1,0.932,yes,yes,yes,yes,0,none,none,,no,yes,daniel,minki,daniel,ashfaq,mk: images are blurred
+128,hudson_bay,2019-04-15,aqua,2019-04-15  18:32,-91.9847,57.8530,-2612500,-2437500,100,4,1,0.932,yes,yes,yes,yes,0,none,none,,no,no,daniel,minki,daniel,ashfaq,
+129,hudson_bay,2010-03-24,terra,2010-03-24  17:13,-91.9653,57.5512,-2637500,-2462500,100,3,1,0.946,yes,yes,yes,yes,1,thin,heavy,,yes,yes,daniel,minki,daniel,ashfaq,
+129,hudson_bay,2010-03-24,aqua,2010-03-24  19:04,-91.9653,57.5512,-2637500,-2462500,100,3,1,0.946,yes,yes,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+130,hudson_bay,2007-04-28,terra,2007-04-28  16:54,-91.7270,58.3115,-2562500,-2412500,100,4,1,0.820,yes,no,yes,no,1,thin,heavy,,no,yes,emma,daniel,daniel,ashfaq,changed clouds to thin
+130,hudson_bay,2007-04-28,aqua,2007-04-28  18:44,-91.7270,58.3115,-2562500,-2412500,100,4,1,0.820,yes,no,yes,no,1,thin,heavy,,no,no,emma,daniel,daniel,ashfaq,changed clouds to thin
+131,hudson_bay,2017-03-29,terra,2017-03-29  16:59,-89.6548,63.3804,-2062500,-2087500,100,3,1,0.937,yes,yes,no,yes,1,thin,,,no,no,daniel,minki,none,ashfaq,
+131,hudson_bay,2017-03-29,aqua,2017-03-29  18:52,-89.6548,63.3804,-2062500,-2087500,100,3,1,0.937,yes,yes,no,no,1,thin,,,no,no,daniel,minki,none,ashfaq,
+132,hudson_bay,2021-06-04,terra,2021-06-04  17:46,-89.3452,61.9893,-2162500,-2212500,100,6,1,0.670,yes,no,yes,yes,0.8,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+132,hudson_bay,2021-06-04,aqua,2021-06-04  18:02,-89.3452,61.9893,-2162500,-2212500,100,6,1,0.670,yes,no,yes,yes,0.8,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,"aa: (360, 280)"
+133,hudson_bay,2013-06-10,terra,2013-06-10  18:12,-88.6600,62.6006,-2087500,-2187500,100,6,1,0.861,yes,no,yes,yes,1,thin,moderate,,yes,no,daniel,minki,daniel,ashfaq,
+133,hudson_bay,2013-06-10,aqua,2013-06-10  18:27,-88.6600,62.6006,-2087500,-2187500,100,6,1,0.861,yes,no,yes,yes,1,thin,light,,yes,no,daniel,minki,daniel,ashfaq,
+134,hudson_bay,2015-08-10,terra,2015-08-10  18:18,-85.7493,66.1195,-1712500,-1987500,100,8,1,0.732,yes,no,no,yes,0,none,,,no,yes,daniel,minki,none,ashfaq,possible tiny floes; mk: mostly cloudy-different date(20100812)
+134,hudson_bay,2015-08-10,aqua,2015-08-10  18:33,-85.7493,66.1195,-1712500,-1987500,100,8,1,0.732,yes,no,no,yes,0,none,,,no,no,daniel,minki,none,ashfaq,possible tiny floes; mk: mostly cloudy-different date(20100812)
+135,hudson_bay,2017-07-06,terra,2017-07-06  17:31,-91.7806,59.2218,-2487500,-2337500,100,7,0.64,0.430,yes,no,yes,yes,0.2,thin,none,,no,no,daniel,minki,daniel,ashfaq,aa: possible tiny floes
+135,hudson_bay,2017-07-06,aqua,2017-07-06  19:20,-91.7806,59.2218,-2487500,-2337500,100,7,0.64,0.430,yes,no,yes,yes,0.2,thin,none,,no,no,daniel,minki,daniel,ashfaq,aa: possible tiny floes
+136,hudson_bay,2012-08-14,terra,2012-08-14  17:47,-84.3641,65.4428,-1712500,-2087500,100,8,1,0.806,yes,no,yes,yes,0.1,thin,none,,no,no,daniel,minki,daniel,ashfaq,
+136,hudson_bay,2012-08-14,aqua,2012-08-14  18:02,-84.3641,65.4428,-1712500,-2087500,100,8,1,0.806,yes,no,yes,yes,0.1,thin,none,,no,no,daniel,minki,daniel,ashfaq,
+137,hudson_bay,2016-07-29,terra,2016-07-29  16:31,-83.9220,55.5840,-2412500,-2987500,100,7,0.682,0.589,yes,no,no,yes,0.8,opaque,,,no,no,daniel,minki,none,ashfaq,
+137,hudson_bay,2016-07-29,aqua,2016-07-29  18:18,-83.9220,55.5840,-2412500,-2987500,100,7,0.682,0.589,yes,no,no,yes,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+138,hudson_bay,2020-05-09,terra,2020-05-09  17:41,-83.9204,62.7690,-1887500,-2337500,100,5,1,0.674,yes,yes,yes,yes,0.1,scattered,none,,no,no,emma,daniel,daniel,ashfaq,
+138,hudson_bay,2020-05-09,aqua,2020-05-09  17:56,-83.9204,62.7690,-1887500,-2337500,100,5,1,0.674,yes,yes,yes,yes,0.1,scattered,none,,no,no,emma,daniel,daniel,ashfaq,
+139,hudson_bay,2018-05-14,terra,2018-05-14  16:41,-83.0888,63.3487,-1812500,-2312500,100,5,1,0.917,yes,yes,no,no,1,thin,,,no,no,daniel,minki,none,ashfaq,
+139,hudson_bay,2018-05-14,aqua,2018-05-14  18:33,-83.0888,63.3487,-1812500,-2312500,100,5,1,0.917,yes,yes,no,no,1,thin,,,no,no,daniel,minki,none,ashfaq,
+140,hudson_bay,2010-05-24,terra,2010-05-24  16:41,-82.3276,58.9710,-2087500,-2737500,100,5,0.96,0.762,yes,no,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,aa: possible tiny floes
+140,hudson_bay,2010-05-24,aqua,2010-05-24  18:33,-82.3276,58.9710,-2087500,-2737500,100,5,0.96,0.762,yes,no,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,aa: possible tiny floes
+141,hudson_bay,2021-05-18,terra,2021-05-18  17:03,-81.3546,62.3046,-1812500,-2462500,100,5,1,0.890,yes,yes,yes,yes,0.9,opaque,moderate,,no,no,emma,daniel,daniel,ashfaq,
+141,hudson_bay,2021-05-18,aqua,2021-05-18  17:18,-81.3546,62.3046,-1812500,-2462500,100,5,1,0.890,yes,yes,yes,yes,0.9,opaque,moderate,,no,no,emma,daniel,daniel,ashfaq,
+142,hudson_bay,2017-07-23,terra,2017-07-23  18:11,-84.7030,65.6131,-1712500,-2062500,100,7,0.44,0.757,no,no,no,no,1,opaque,,,,no,daniel,,,,
+142,hudson_bay,2017-07-23,aqua,2017-07-23  18:27,-84.7030,65.6131,-1712500,-2062500,100,7,0.44,0.757,no,no,no,no,1,opaque,,,,no,daniel,,,,
+143,hudson_bay,2015-07-20,terra,2015-07-20  16:25,-79.9135,56.4758,-2137500,-3062500,100,7,0.542,0.671,no,no,no,yes,1,opaque,,,no,no,emma,daniel,none,ashfaq,
+143,hudson_bay,2015-07-20,aqua,2015-07-20  18:33,-79.9135,56.4758,-2137500,-3062500,100,7,0.542,0.671,no,no,no,yes,0.9,opaque,,,no,no,emma,daniel,none,ashfaq,
+144,hudson_bay,2009-06-05,terra,2009-06-05  15:58,-78.7510,60.5259,-1812500,-2712500,100,6,1,0.795,yes,yes,yes,yes,0.9,opaque,heavy,,no,yes,emma,daniel,emma,daniel,changed clouds to opaque
+144,hudson_bay,2009-06-05,aqua,2009-06-05  17:53,-78.7510,60.5259,-1812500,-2712500,100,6,1,0.795,yes,yes,yes,yes,0.8,thin,heavy,,no,no,emma,daniel,emma,daniel,changed clouds to thin
+145,hudson_bay,2009-06-15,terra,2009-06-15  16:36,-78.4078,58.3161,-1937500,-2937500,100,6,1,0.768,yes,no,no,no,0.9,scattered,,,no,yes,emma,daniel,none,ashfaq,"changed visible_floes to ""no"""
+145,hudson_bay,2009-06-15,aqua,2009-06-15  18:29,-78.4078,58.3161,-1937500,-2937500,100,6,1,0.768,yes,no,no,no,0.9,scattered,,,no,no,emma,daniel,none,ashfaq,"changed visible_floes to ""no"""
+146,hudson_bay,2021-04-13,terra,2021-04-13  16:33,-78.3926,59.8663,-1837500,-2787500,100,4,1,0.886,yes,yes,yes,yes,1,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+146,hudson_bay,2021-04-13,aqua,2021-04-13  18:25,-78.3926,59.8663,-1837500,-2787500,100,4,1,0.886,yes,yes,yes,yes,0.8,thin,moderate,,no,no,daniel,minki,daniel,ashfaq,
+147,hudson_bay,2006-04-12,terra,2006-04-12  15:46,-78.1113,56.1285,-2062500,-3162500,100,4,1,0.955,no,no,no,no,1,opaque,,,no,yes,daniel,minki,none,ashfaq,
+147,hudson_bay,2006-04-12,aqua,2006-04-12  17:33,-78.1113,56.1285,-2062500,-3162500,100,4,1,0.955,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+148,laptev_sea,2014-08-05,aqua,2014-08-05  02:22,123.6901,80.0218,212500,1062500,100,8,0.68,0.465,yes,no,yes,yes,,scattered,moderate,,,yes,daniel,,,,
+148,laptev_sea,2014-08-05,terra,2014-08-05  05:15,123.6901,80.0218,212500,1062500,100,8,0.68,0.465,yes,no,yes,yes,,scattered,moderate,,,yes,daniel,,,,
+149,laptev_sea,2016-04-02,aqua,2016-04-02  02:35,105.4786,79.0259,587500,1037500,100,4,1,0.925,no,no,no,no,1,opaque,,,no,yes,ellen,ethan,none,ashfaq,
+149,laptev_sea,2016-04-02,terra,2016-04-02  07:06,105.4786,79.0259,587500,1037500,100,4,1,0.925,yes,no,no,no,1,opaque,,,no,no,ellen,ethan,none,ashfaq,
+150,laptev_sea,2008-03-30,aqua,2008-03-30  03:04,107.7158,77.7110,612500,1187500,100,3,1,0.914,yes,yes,yes,yes,0.4,thin,light,,no,no,ellen,ethan,ethan,daniel,dw: increased cloud fraction
+150,laptev_sea,2008-03-30,terra,2008-03-30  05:59,107.7158,77.7110,612500,1187500,100,3,1,0.914,yes,yes,yes,yes,0.9,thin,moderate,,no,no,ellen,ethan,ethan,daniel,dw: increased cloud fraction
+151,laptev_sea,2014-03-13,aqua,2014-03-13  03:18,102.5288,79.4967,562500,1137500,100,3,0.8,0.904,yes,yes,yes,yes,,thin,light,,,no,daniel,,,,
+151,laptev_sea,2014-03-13,terra,2014-03-13  07:49,102.5288,79.4967,612500,962500,100,3,0.8,0.904,yes,yes,yes,yes,,thin,light,,,yes,daniel,,,,
+152,laptev_sea,2008-06-01,aqua,2008-06-01  03:59,115.9588,76.2695,487500,1412500,100,6,1,0.843,yes,yes,yes,yes,0.1,scattered,light,,no,no,ellen,ethan,daniel,ashfaq,"aa: (140, 230)?"
+152,laptev_sea,2008-06-01,terra,2008-06-01  05:16,115.9588,76.2695,487500,1412500,100,6,1,0.843,yes,yes,yes,yes,0.2,scattered,moderate,,no,no,ellen,ethan,daniel,ashfaq,
+153,laptev_sea,2019-08-16,aqua,2019-08-16  01:50,119.6384,79.1417,312500,1137500,100,8,0.8,0.498,yes,no,no,no,0.8,thin,,,no,no,ellen,ethan,none,ashfaq,
+153,laptev_sea,2019-08-16,terra,2019-08-16  06:22,119.6384,79.1417,312500,1137500,100,8,0.8,0.498,yes,no,no,yes,1,opaque,,,no,no,ellen,ethan,none,ashfaq,
+154,laptev_sea,2007-07-25,aqua,2007-07-25  01:32,126.0274,78.9352,187500,1187500,100,7,0.64,0.714,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+154,laptev_sea,2007-07-25,terra,2007-07-25  06:04,126.0274,78.9352,187500,1187500,100,7,0.64,0.714,no,no,no,no,1,opaque,,,no,yes,daniel,minki,none,ashfaq,
+155,laptev_sea,2006-09-07,aqua,2006-09-07  02:27,126.3844,78.4833,187500,1237500,100,9,0.92,0.647,yes,no,yes,yes,0.1,thin,light,,no,no,daniel,minki,daniel,ashfaq,aa: possible floes on left-center
+155,laptev_sea,2006-09-07,terra,2006-09-07  05:21,126.3844,78.4833,187500,1237500,100,9,0.92,0.647,yes,no,yes,yes,0.6,scattered,light,,no,no,daniel,minki,daniel,ashfaq,
+156,laptev_sea,2007-04-05,aqua,2007-04-05  02:14,126.9888,74.3626,237500,1687500,100,4,1,0.898,yes,yes,yes,yes,0.8,scattered,light,,no,yes,ellen,ethan,daniel,ashfaq,
+156,laptev_sea,2007-04-05,terra,2007-04-05  03:32,126.9888,74.3626,237500,1687500,100,4,1,0.898,yes,yes,yes,yes,0.9,scattered,light,,no,yes,ellen,ethan,daniel,ashfaq,
+157,laptev_sea,2014-04-03,aqua,2014-04-03  03:34,127.8228,74.3925,212500,1687500,100,4,1,0.875,yes,no,yes,yes,1,scattered,light,,no,no,ellen,ethan,daniel,ashfaq,
+157,laptev_sea,2014-04-03,terra,2014-04-03  04:52,127.8228,74.3925,212500,1687500,100,4,1,0.875,yes,no,yes,yes,1,scattered,light,,no,yes,ellen,ethan,daniel,ashfaq,
+158,laptev_sea,2008-07-20,aqua,2008-07-20  03:04,129.0626,75.5720,162500,1562500,100,7,1,0.661,yes,no,yes,yes,0.9,thin,heavy,,no,no,ellen,ethan,daniel,ashfaq,aa: one of the most difficult False Color Image
+158,laptev_sea,2008-07-20,terra,2008-07-20  04:21,129.0626,75.5720,162500,1562500,100,7,1,0.661,yes,no,yes,yes,0.9,thin,heavy,,no,no,ellen,ethan,daniel,ashfaq,
+159,laptev_sea,2022-09-21,aqua,2022-09-21  01:41,129.3518,79.4767,112500,1137500,100,9,0.68,0.646,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+159,laptev_sea,2022-09-21,terra,2022-09-21  04:54,129.3518,79.4767,112500,1137500,100,9,0.68,0.646,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+160,laptev_sea,2017-05-28,aqua,2017-05-28  02:50,130.2002,74.9148,137500,1637500,100,5,1,0.640,yes,yes,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+160,laptev_sea,2017-05-28,terra,2017-05-28  04:08,130.2002,74.9148,137500,1637500,100,5,1,0.640,yes,yes,yes,yes,1,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+161,laptev_sea,2010-05-19,aqua,2010-05-19  01:51,130.8151,75.8386,112500,1537500,100,5,1,0.577,yes,yes,yes,yes,0.8,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+161,laptev_sea,2010-05-19,terra,2010-05-19  04:45,130.8151,75.8386,112500,1537500,100,5,1,0.577,yes,yes,yes,yes,0.9,thin,heavy,,no,no,daniel,minki,daniel,ashfaq,
+162,laptev_sea,2010-06-22,aqua,2010-06-22  03:16,131.1287,74.7057,112500,1662500,100,6,0.8,0.600,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+162,laptev_sea,2010-06-22,terra,2010-06-22  04:33,131.1287,74.7057,112500,1662500,100,6,0.8,0.600,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+163,laptev_sea,2012-07-04,terra,2012-07-04  03:01,132.0750,74.2664,87500,1712500,100,7,0.68,0.515,no,no,no,no,1,opaque,,,no,yes,daniel,minki,none,ashfaq,
+163,laptev_sea,2012-07-04,aqua,2012-07-04  03:21,132.0750,74.2664,87500,1712500,100,7,0.68,0.515,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+164,laptev_sea,2006-08-06,aqua,2006-08-06  02:26,134.4543,77.9265,12500,1312500,100,8,0.88,0.455,yes,no,yes,yes,0.4,thin,none,,no,yes,ellen,ethan,daniel,ashfaq,
+164,laptev_sea,2006-08-06,terra,2006-08-06  03:43,134.4543,77.9265,12500,1312500,100,8,0.88,0.455,yes,no,yes,yes,0.4,thin,none,,no,yes,ellen,ethan,daniel,ashfaq,
+165,laptev_sea,2016-06-07,aqua,2016-06-07  02:20,136.4203,76.0992,-37500,1512500,100,6,0.952,0.389,yes,yes,no,yes,0.8,thin,,,no,no,daniel,minki,none,ashfaq,
+165,laptev_sea,2016-06-07,terra,2016-06-07  03:38,136.4203,76.0992,-37500,1512500,100,6,0.952,0.389,yes,yes,no,yes,0.8,thin,,,no,no,daniel,minki,none,ashfaq,
+166,laptev_sea,2016-09-04,aqua,2016-09-04  00:36,136.9306,79.7507,-37500,1112500,100,9,1,0.679,yes,no,yes,yes,0,thin,none,,no,no,ellen,ethan,daniel,ashfaq,aa: possible tiny floes but I think this one is beautifully done
+166,laptev_sea,2016-09-04,terra,2016-09-04  05:09,136.9306,79.7507,-37500,1112500,100,9,1,0.679,yes,no,yes,yes,0,none,none,,no,no,ellen,ethan,daniel,ashfaq,
+167,laptev_sea,2007-05-04,aqua,2007-05-04  01:44,137.4896,76.7742,-62500,1437500,100,5,1,0.804,no,no,no,no,1,opaque,,,no,no,ellen,ethan,none,ashfaq,
+167,laptev_sea,2007-05-04,terra,2007-05-04  04:38,137.4896,76.7742,-62500,1437500,100,5,1,0.804,no,no,no,no,1,opaque,,,no,yes,ellen,ethan,none,ashfaq,
+168,laptev_sea,2011-03-29,aqua,2011-03-29  04:06,110.0452,77.1968,587500,1262500,100,3,0.92,0.902,yes,yes,yes,yes,0.4,scattered,,,,no,daniel,,,,
+168,laptev_sea,2011-03-29,terra,2011-03-29  05:22,110.0452,77.1968,587500,1262500,100,3,0.92,0.902,yes,yes,yes,yes,0.4,scattered,,,,no,daniel,,,,
+169,sea_of_okhostk,2009-06-08,terra,2009-06-08  01:41,137.4091,55.3648,-162500,3862500,100,6,0.818,0.802,yes,yes,no,yes,0.1,thin,,,yes,no,daniel,minki,none,ashfaq,"ice near land, not necessarily actually landfast - could be brash ice, pancakes, etc.  Floes are too small to accurately distinguish."
+169,sea_of_okhostk,2009-06-08,aqua,2009-06-08  03:33,137.4091,55.3648,-162500,3862500,100,6,0.818,0.802,yes,yes,no,yes,0.1,thin,,,no,no,daniel,minki,none,ashfaq,"ice near land, not necessarily actually landfast - could be brash ice, pancakes, etc. Floes are too small to accurately distinguish."
+170,sea_of_okhostk,2014-06-05,terra,2014-06-05  02:36,137.6754,54.0947,-187500,4012500,100,6,0.842,0.777,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+170,sea_of_okhostk,2014-06-05,aqua,2014-06-05  04:23,137.6754,54.0947,-187500,4012500,100,6,0.842,0.777,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+171,sea_of_okhostk,2011-06-01,terra,2011-06-01  02:10,141.4211,54.9758,-437500,3887500,100,6,0.48,0.395,yes,no,yes,yes,0.1,thin,none,,,no,daniel,,,,
+171,sea_of_okhostk,2011-06-01,aqua,2011-06-01  03:58,141.4211,54.9758,-437500,3887500,100,6,0.48,0.395,yes,no,yes,yes,0.1,thin,none,,,no,daniel,,,,
+172,sea_of_okhostk,2017-04-28,terra,2017-04-28  02:23,138.9909,56.1622,-262500,3762500,100,4,1,0.707,no,no,no,no,1,opaque,,,no,no,emma,ellen,none,ashfaq,changed frac from 0.9 to 1
+172,sea_of_okhostk,2017-04-28,aqua,2017-04-28  04:11,138.9909,56.1622,-262500,3762500,100,4,1,0.707,no,no,no,no,1,opaque,,,no,no,emma,ellen,none,ashfaq,
+173,sea_of_okhostk,2015-06-13,terra,2015-06-13  02:54,138.0892,54.7132,-212500,3937500,100,6,0.6,0.773,yes,no,no,yes,0.1,thin,,,,yes,daniel,,,,
+173,sea_of_okhostk,2015-06-13,aqua,2015-06-13  03:04,138.0892,54.7132,-212500,3937500,100,6,0.6,0.773,yes,no,no,yes,0.1,thin,,,,no,daniel,,,,
+174,sea_of_okhostk,2022-05-24,terra,2022-05-24  00:59,140.5505,54.1835,-387500,3987500,100,5,0.762,0.522,no,no,no,no,1,opaque,,,no,yes,emma,ellen,none,ashfaq,
+174,sea_of_okhostk,2022-05-24,aqua,2022-05-24  02:49,140.5505,54.1835,-387500,3987500,100,5,0.762,0.522,no,no,no,no,1,opaque,,,no,no,emma,ellen,none,ashfaq,
+175,sea_of_okhostk,2010-06-04,terra,2010-06-04  01:34,139.6859,55.7081,-312500,3812500,100,6,0.8,0.536,yes,no,no,no,0.9,opaque,,,yes,no,daniel,minki,daniel,ashfaq,dw: no clear floe shapes
+175,sea_of_okhostk,2010-06-04,aqua,2010-06-04  03:24,139.6859,55.7081,-312500,3812500,100,6,0.8,0.536,yes,no,yes,yes,0.6,scattered,moderate,,no,no,daniel,minki,daniel,ashfaq,aa: water sample was colllected under the cloud cover
+176,sea_of_okhostk,2019-04-27,terra,2019-04-27  02:16,143.8239,58.4442,-537500,3462500,100,4,0.64,0.459,yes,no,no,yes,0.1,thin,,,yes,no,emma,ellen,none,ashfaq,changed from 0 to 0.2 thin
+176,sea_of_okhostk,2019-04-27,aqua,2019-04-27  02:28,143.8239,58.4442,-537500,3462500,100,4,0.64,0.459,yes,no,no,yes,0.2,thin,,,yes,no,emma,ellen,none,ashfaq,changed from 0 to 0.2 thin
+177,sea_of_okhostk,2016-03-31,terra,2016-03-31  02:28,144.6166,55.7855,-637500,3762500,100,3,1,0.725,no,no,no,no,1,opaque,,,no,yes,emma,ellen,none,ashfaq,
+177,sea_of_okhostk,2016-03-31,aqua,2016-03-31  02:40,144.6166,55.7855,-637500,3762500,100,3,1,0.725,no,no,no,no,1,opaque,,,no,no,emma,ellen,none,ashfaq,
+178,sea_of_okhostk,2007-03-15,terra,2007-03-15  01:40,145.0290,54.6746,-687500,3887500,100,3,1,0.822,yes,no,no,yes,0.5,scattered,,,yes,no,daniel,minki,none,ashfaq,Complex ice shapes -- hard to tell stage of growth or distinguish any individual ice floes
+178,sea_of_okhostk,2007-03-15,aqua,2007-03-15  03:28,145.0290,54.6746,-687500,3887500,100,3,1,0.822,yes,no,no,yes,0.8,scattered,,,no,no,daniel,minki,none,ashfaq,Complex ice shapes -- hard to tell stage of growth or distinguish any individual ice floes
+179,sea_of_okhostk,2010-04-17,terra,2010-04-17  01:34,145.5432,53.9801,-737500,3962500,100,4,1,0.507,yes,no,no,yes,0.2,thin,,,no,no,emma,ellen,none,ashfaq,
+179,sea_of_okhostk,2010-04-17,aqua,2010-04-17  03:23,145.5432,53.9801,-737500,3962500,100,4,1,0.507,yes,no,no,yes,0.3,thin,,,no,no,emma,ellen,none,ashfaq,aa: the false color image is a piece of art
+180,sea_of_okhostk,2010-03-08,terra,2010-03-08  00:45,147.5093,54.3871,-862500,3887500,100,3,0.92,0.563,yes,no,no,yes,0.8,scattered,,,no,no,emma,ellen,none,ashfaq,
+180,sea_of_okhostk,2010-03-08,aqua,2010-03-08  02:35,147.5093,54.3871,-862500,3887500,100,3,0.92,0.563,yes,no,no,yes,0.7,scattered,,,no,no,emma,ellen,none,ashfaq,
+181,sea_of_okhostk,2014-03-12,terra,2014-03-12  00:39,147.9946,52.8215,-937500,4062500,100,3,1,0.696,yes,no,no,yes,0.2,thin,,,no,no,emma,ellen,none,ashfaq,
+181,sea_of_okhostk,2014-03-12,aqua,2014-03-12  02:26,147.9946,52.8215,-937500,4062500,100,3,1,0.696,yes,no,no,yes,0.1,thin,,,no,no,emma,ellen,none,ashfaq,aa: clear water but under heavy cloud
+182,sea_of_okhostk,2014-03-08,terra,2014-03-08  01:04,148.5819,52.5235,-987500,4087500,100,3,0.88,0.441,yes,no,no,yes,0.8,thin,,,no,no,daniel,minki,none,ashfaq,aa: possible floe at the center?
+182,sea_of_okhostk,2014-03-08,aqua,2014-03-08  02:51,148.5819,52.5235,-987500,4087500,100,3,0.88,0.441,yes,no,no,yes,0.9,scattered,,,no,no,daniel,minki,none,ashfaq,
+183,sea_of_okhostk,2021-04-05,terra,2021-04-05  00:55,148.8991,55.9328,-912500,3687500,100,4,1,0.636,yes,no,no,yes,0.9,thin,,,no,no,emma,ellen,none,ashfaq,
+183,sea_of_okhostk,2021-04-05,aqua,2021-04-05  02:45,148.8991,55.9328,-912500,3687500,100,4,1,0.636,yes,no,no,yes,0.2,thin,,,no,no,emma,ellen,none,ashfaq,
+184,sea_of_okhostk,2009-05-24,terra,2009-05-24  00:44,153.4349,58.3237,-1112500,3337500,100,5,0.44,0.402,yes,no,no,yes,1,thin,,,no,no,emma,ellen,none,ashfaq,
+184,sea_of_okhostk,2009-05-24,aqua,2009-05-24  02:38,153.4349,58.3237,-1112500,3337500,100,5,0.44,0.402,yes,no,no,yes,1,thin,,,no,no,emma,ellen,none,ashfaq,
+185,sea_of_okhostk,2011-05-04,terra,2011-05-04  01:44,154.4742,58.5899,-1162500,3287500,100,5,0.625,0.383,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+185,sea_of_okhostk,2011-05-04,aqua,2011-05-04  01:57,154.4742,58.5899,-1162500,3287500,100,5,0.625,0.383,no,no,no,no,1,opaque,,,no,no,daniel,minki,none,ashfaq,
+186,sea_of_okhostk,2017-05-23,terra,2017-05-23  00:37,155.1829,59.6011,-1162500,3162500,100,5,0.316,0.575,yes,yes,no,yes,0.6,thin,light,,yes,no,emma,ellen,daniel,ashfaq,
+186,sea_of_okhostk,2017-05-23,aqua,2017-05-23  02:27,155.1829,59.6011,-1162500,3162500,100,5,0.316,0.575,yes,yes,yes,yes,0.4,thin,light,,no,no,emma,ellen,daniel,ashfaq,
+187,sea_of_okhostk,2013-04-29,terra,2013-04-29  01:08,155.7310,59.7278,-1187500,3137500,100,4,0.609,0.612,yes,yes,no,yes,1,thin,,,no,no,daniel,minki,none,ashfaq,
+187,sea_of_okhostk,2013-04-29,aqua,2013-04-29  02:59,155.7310,59.7278,-1187500,3137500,100,4,0.609,0.612,yes,yes,no,yes,1,thin,,,no,yes,daniel,minki,none,ashfaq,Artifacts detected; changed to yes
+188,sea_of_okhostk,2015-03-12,terra,2015-03-12  01:45,156.8384,57.6608,-1337500,3337500,100,3,1,0.660,yes,no,yes,yes,1,opaque,moderate,,no,yes,daniel,minki,daniel,ashfaq,
+188,sea_of_okhostk,2015-03-12,aqua,2015-03-12  01:57,156.8384,57.6608,-1337500,3337500,100,3,1,0.660,yes,no,yes,no,1,opaque,heavy,,no,no,daniel,minki,daniel,ashfaq,floe outlines unclear -- checked against falsecolor image and previous day image on worldview
+189,sea_of_okhostk,2012-04-26,terra,2012-04-26  01:07,163.0858,61.4172,-1487500,2787500,100,4,1,0.778,yes,yes,yes,yes,0.8,thin,light,,yes,no,daniel,minki,daniel,ashfaq,
+189,sea_of_okhostk,2012-04-26,aqua,2012-04-26  01:21,163.0858,61.4172,-1487500,2787500,100,4,1,0.778,yes,yes,yes,yes,0.7,thin,light,,yes,no,daniel,minki,daniel,ashfaq,
